@@ -1,0 +1,109 @@
+# docker-compose.yml
+# AWS credentials loaded from .env file for MLflow S3 artifact upload
+
+x-airflow-common: &airflow-common
+  build:
+    context: .
+    dockerfile: Dockerfile
+  environment: &airflow-env
+    AIRFLOW__CORE__EXECUTOR: LocalExecutor
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+    AIRFLOW__CORE__FERNET_KEY: ""
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+    AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "true"
+
+    # MLflow remote server
+    MLFLOW_TRACKING_URI: http://ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com
+    MLFLOW_MODEL_NAME: distilbert-mental-health # change folder in MLflow
+
+    # AWS credentials for MLflow S3 artifact upload
+    # Values come from .env file — never hardcode real keys here
+    AWS_ACCESS_KEY_ID:     ${AWS_ACCESS_KEY_ID}
+    AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
+    AWS_DEFAULT_REGION:    ${AWS_DEFAULT_REGION}
+
+    # Suppress warnings
+    GIT_PYTHON_REFRESH: "quiet"
+
+    # Data paths
+    MENTAL_HEALTH_TRAIN_CSV: /opt/airflow/data/mental_heath_unbanlanced.csv
+    MENTAL_HEALTH_TEST_CSV:  /opt/airflow/data/mental_health_combined_test.csv
+    REFERENCE_DATA_PATH:     /opt/airflow/data/reference_train.parquet
+
+    # Training hyper-params
+    RETRAIN_EPOCHS:     "2"
+    RETRAIN_BATCH_SIZE: "16"
+    RETRAIN_LR:         "2e-5"
+    RETRAIN_MAX_LEN:    "128"
+
+    # GPU visibility (safe to keep even without GPU)
+    NVIDIA_VISIBLE_DEVICES: all
+    NVIDIA_DRIVER_CAPABILITIES: compute,utility
+
+  volumes:
+    - ./dags:/opt/airflow/dags
+    - ./logs:/opt/airflow/logs
+    - ./data:/opt/airflow/data
+
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+services:
+
+  # PostgreSQL
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_USER:     airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB:       airflow
+    volumes:
+      - postgres-db-volume:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "airflow"]
+      interval: 10s
+      retries: 5
+
+  # Airflow init
+  airflow-init:
+    <<: *airflow-common
+    command:
+      - bash
+      - -c
+      - |
+        airflow db migrate
+        airflow users create \
+          --username admin \
+          --password admin \
+          --firstname Admin \
+          --lastname User \
+          --role Admin \
+          --email admin@example.com
+    restart: "no"
+
+  # Airflow webserver
+  airflow-webserver:
+    <<: *airflow-common
+    command: webserver
+    ports:
+      - "8080:8080"
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8080/health"]
+      interval: 30s
+      retries: 5
+
+  # Airflow scheduler
+  airflow-scheduler:
+    <<: *airflow-common
+    command: scheduler
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+
+volumes:
+  postgres-db-volume:

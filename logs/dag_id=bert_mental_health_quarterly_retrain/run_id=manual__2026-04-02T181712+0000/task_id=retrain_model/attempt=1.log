@@ -1,0 +1,175 @@
+[2026-04-02T18:17:42.883+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T18:17:42.926+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T18:17:12+00:00 [queued]>
+[2026-04-02T18:17:42.940+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T18:17:12+00:00 [queued]>
+[2026-04-02T18:17:42.941+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T18:17:42.956+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-04-02 18:17:12+00:00
+[2026-04-02T18:17:42.969+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'manual__2026-04-02T18:17:12+00:00', '--job-id', '23', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp0sl1b66x']
+[2026-04-02T18:17:42.972+0000] {standard_task_runner.py:91} INFO - Job 23: Subtask retrain_model
+[2026-04-02T18:17:42.972+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=295) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T18:17:42.973+0000] {standard_task_runner.py:63} INFO - Started process 296 to run task
+[2026-04-02T18:17:43.047+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T18:17:12+00:00 [running]> on host b5e29a553b8d
+[2026-04-02T18:17:43.179+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-04-02T18:17:12+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-02T18:17:12+00:00'
+[2026-04-02T18:17:43.180+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T18:17:49.379+0000] {logging_mixin.py:188} INFO - Training device : cuda
+[2026-04-02T18:17:49.381+0000] {logging_mixin.py:188} INFO - GPU             : NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-04-02T18:17:49.382+0000] {logging_mixin.py:188} INFO - VRAM            : 6.4 GB
+[2026-04-02T18:17:49.658+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T18:17:53.471+0000] {logging_mixin.py:188} INFO - Train batches: 5582 | Val batches: 621
+[2026-04-02T18:17:53.570+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (No Production version yet)
+[2026-04-02T18:21:57.364+0000] {logging_mixin.py:188} WARNING - Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[2026-04-02T18:21:58.991+0000] {logging_mixin.py:188} INFO - 
+── Epoch 1/1 starting ──
+[2026-04-02T18:22:20.023+0000] {logging_mixin.py:188} INFO -   [train] batch 100/5582  loss=1.3935
+[2026-04-02T18:22:38.878+0000] {logging_mixin.py:188} INFO -   [train] batch 200/5582  loss=1.0937
+[2026-04-02T18:22:56.850+0000] {logging_mixin.py:188} INFO -   [train] batch 300/5582  loss=0.5799
+[2026-04-02T18:23:15.832+0000] {logging_mixin.py:188} INFO -   [train] batch 400/5582  loss=0.6640
+[2026-04-02T18:23:34.136+0000] {logging_mixin.py:188} INFO -   [train] batch 500/5582  loss=0.5249
+[2026-04-02T18:23:52.361+0000] {logging_mixin.py:188} INFO -   [train] batch 600/5582  loss=1.1862
+[2026-04-02T18:24:12.321+0000] {logging_mixin.py:188} INFO -   [train] batch 700/5582  loss=0.8585
+[2026-04-02T18:24:30.068+0000] {logging_mixin.py:188} INFO -   [train] batch 800/5582  loss=0.4098
+[2026-04-02T18:24:48.571+0000] {logging_mixin.py:188} INFO -   [train] batch 900/5582  loss=0.7403
+[2026-04-02T18:25:07.507+0000] {logging_mixin.py:188} INFO -   [train] batch 1000/5582  loss=0.9194
+[2026-04-02T18:25:25.826+0000] {logging_mixin.py:188} INFO -   [train] batch 1100/5582  loss=0.7741
+[2026-04-02T18:25:43.615+0000] {logging_mixin.py:188} INFO -   [train] batch 1200/5582  loss=0.3382
+[2026-04-02T18:26:01.633+0000] {logging_mixin.py:188} INFO -   [train] batch 1300/5582  loss=0.4754
+[2026-04-02T18:26:20.461+0000] {logging_mixin.py:188} INFO -   [train] batch 1400/5582  loss=0.6978
+[2026-04-02T18:26:39.249+0000] {logging_mixin.py:188} INFO -   [train] batch 1500/5582  loss=0.3043
+[2026-04-02T18:26:56.850+0000] {logging_mixin.py:188} INFO -   [train] batch 1600/5582  loss=0.6546
+[2026-04-02T18:27:15.820+0000] {logging_mixin.py:188} INFO -   [train] batch 1700/5582  loss=0.2815
+[2026-04-02T18:27:36.242+0000] {logging_mixin.py:188} INFO -   [train] batch 1800/5582  loss=0.7009
+[2026-04-02T18:27:55.157+0000] {logging_mixin.py:188} INFO -   [train] batch 1900/5582  loss=0.4003
+[2026-04-02T18:28:13.803+0000] {logging_mixin.py:188} INFO -   [train] batch 2000/5582  loss=1.3102
+[2026-04-02T18:28:33.422+0000] {logging_mixin.py:188} INFO -   [train] batch 2100/5582  loss=0.3772
+[2026-04-02T18:28:52.193+0000] {logging_mixin.py:188} INFO -   [train] batch 2200/5582  loss=0.1946
+[2026-04-02T18:29:09.571+0000] {logging_mixin.py:188} INFO -   [train] batch 2300/5582  loss=0.2152
+[2026-04-02T18:29:28.818+0000] {logging_mixin.py:188} INFO -   [train] batch 2400/5582  loss=0.5836
+[2026-04-02T18:29:46.675+0000] {logging_mixin.py:188} INFO -   [train] batch 2500/5582  loss=0.3570
+[2026-04-02T18:30:04.988+0000] {logging_mixin.py:188} INFO -   [train] batch 2600/5582  loss=0.3792
+[2026-04-02T18:30:24.356+0000] {logging_mixin.py:188} INFO -   [train] batch 2700/5582  loss=0.6797
+[2026-04-02T18:30:42.392+0000] {logging_mixin.py:188} INFO -   [train] batch 2800/5582  loss=0.2794
+[2026-04-02T18:31:01.475+0000] {logging_mixin.py:188} INFO -   [train] batch 2900/5582  loss=0.4773
+[2026-04-02T18:31:20.474+0000] {logging_mixin.py:188} INFO -   [train] batch 3000/5582  loss=0.5826
+[2026-04-02T18:31:40.117+0000] {logging_mixin.py:188} INFO -   [train] batch 3100/5582  loss=0.7637
+[2026-04-02T18:32:00.652+0000] {logging_mixin.py:188} INFO -   [train] batch 3200/5582  loss=0.5003
+[2026-04-02T18:32:19.202+0000] {logging_mixin.py:188} INFO -   [train] batch 3300/5582  loss=0.6820
+[2026-04-02T18:32:37.356+0000] {logging_mixin.py:188} INFO -   [train] batch 3400/5582  loss=0.9584
+[2026-04-02T18:32:56.192+0000] {logging_mixin.py:188} INFO -   [train] batch 3500/5582  loss=0.2004
+[2026-04-02T18:33:14.329+0000] {logging_mixin.py:188} INFO -   [train] batch 3600/5582  loss=0.7694
+[2026-04-02T18:33:33.280+0000] {logging_mixin.py:188} INFO -   [train] batch 3700/5582  loss=0.6254
+[2026-04-02T18:33:52.914+0000] {logging_mixin.py:188} INFO -   [train] batch 3800/5582  loss=0.6632
+[2026-04-02T18:34:11.277+0000] {logging_mixin.py:188} INFO -   [train] batch 3900/5582  loss=0.8982
+[2026-04-02T18:34:29.392+0000] {logging_mixin.py:188} INFO -   [train] batch 4000/5582  loss=0.6505
+[2026-04-02T18:34:49.647+0000] {logging_mixin.py:188} INFO -   [train] batch 4100/5582  loss=0.8572
+[2026-04-02T18:35:08.031+0000] {logging_mixin.py:188} INFO -   [train] batch 4200/5582  loss=0.2359
+[2026-04-02T18:35:27.097+0000] {logging_mixin.py:188} INFO -   [train] batch 4300/5582  loss=0.7926
+[2026-04-02T18:35:48.111+0000] {logging_mixin.py:188} INFO -   [train] batch 4400/5582  loss=0.4023
+[2026-04-02T18:36:08.013+0000] {logging_mixin.py:188} INFO -   [train] batch 4500/5582  loss=0.4294
+[2026-04-02T18:36:28.028+0000] {logging_mixin.py:188} INFO -   [train] batch 4600/5582  loss=0.4102
+[2026-04-02T18:36:49.171+0000] {logging_mixin.py:188} INFO -   [train] batch 4700/5582  loss=0.7305
+[2026-04-02T18:37:06.550+0000] {logging_mixin.py:188} INFO -   [train] batch 4800/5582  loss=0.5200
+[2026-04-02T18:37:24.938+0000] {logging_mixin.py:188} INFO -   [train] batch 4900/5582  loss=0.3945
+[2026-04-02T18:37:44.313+0000] {logging_mixin.py:188} INFO -   [train] batch 5000/5582  loss=0.6847
+[2026-04-02T18:38:02.471+0000] {logging_mixin.py:188} INFO -   [train] batch 5100/5582  loss=0.4809
+[2026-04-02T18:38:21.120+0000] {logging_mixin.py:188} INFO -   [train] batch 5200/5582  loss=0.8191
+[2026-04-02T18:38:40.920+0000] {logging_mixin.py:188} INFO -   [train] batch 5300/5582  loss=0.7434
+[2026-04-02T18:38:58.770+0000] {logging_mixin.py:188} INFO -   [train] batch 5400/5582  loss=0.4478
+[2026-04-02T18:39:16.488+0000] {logging_mixin.py:188} INFO -   [train] batch 5500/5582  loss=0.6170
+[2026-04-02T18:39:59.197+0000] {logging_mixin.py:188} INFO - Epoch 1/1  train_loss=0.5602  val_loss=0.4426  acc=0.8182  macro_f1=0.8072
+[2026-04-02T18:40:00.153+0000] {logging_mixin.py:188} INFO - Saving model to /tmp then uploading via MLflow proxy...
+[2026-04-02T18:40:01.369+0000] {logging_mixin.py:188} WARNING - 2026/04/02 18:40:01 WARNING mlflow.utils.requirements_utils: Found torch version (2.2.2+cu121) contains a local version label (+cu121). MLflow logged a pip requirement for this package as 'torch==2.2.2' without the local version label to make it installable from PyPI. To specify pip requirements containing local version labels, please use `conda_env` or `pip_requirements`.
+[2026-04-02T18:40:10.609+0000] {logging_mixin.py:188} WARNING - 2026/04/02 18:40:10 WARNING mlflow.utils.requirements_utils: Found torch version (2.2.2+cu121) contains a local version label (+cu121). MLflow logged a pip requirement for this package as 'torch==2.2.2' without the local version label to make it installable from PyPI. To specify pip requirements containing local version labels, please use `conda_env` or `pip_requirements`.
+[2026-04-02T18:40:11.785+0000] {logging_mixin.py:188} WARNING - 2026/04/02 18:40:11 WARNING mlflow.utils.requirements_utils: Found torch version (2.2.2+cu121) contains a local version label (+cu121). MLflow logged a pip requirement for this package as 'torch==2.2.2' without the local version label to make it installable from PyPI. To specify pip requirements containing local version labels, please use `conda_env` or `pip_requirements`.
+[2026-04-02T18:40:16.982+0000] {logging_mixin.py:188} WARNING - 2026/04/02 18:40:16 WARNING mlflow.utils.requirements_utils: Found torch version (2.2.2+cu121) contains a local version label (+cu121). MLflow logged a pip requirement for this package as 'torch==2.2.2' without the local version label to make it installable from PyPI. To specify pip requirements containing local version labels, please use `conda_env` or `pip_requirements`.
+[2026-04-02T18:40:20.197+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T18:40:20.198+0000] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 460, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/bert_retrain_dag.py", line 312, in retrain_model
+    mlflow.pytorch.log_model(
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/pytorch/__init__.py", line 298, in log_model
+    return Model.log(
+           ^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/models/model.py", line 656, in log
+    mlflow.tracking.fluent.log_artifacts(local_path, mlflow_model.artifact_path, run_id)
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/tracking/fluent.py", line 1096, in log_artifacts
+    MlflowClient().log_artifacts(run_id, local_dir, artifact_path)
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/tracking/client.py", line 1242, in log_artifacts
+    self._tracking_client.log_artifacts(run_id, local_dir, artifact_path)
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/tracking/_tracking_service/client.py", line 570, in log_artifacts
+    self._get_artifact_repo(run_id).log_artifacts(local_dir, artifact_path)
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/store/artifact/s3_artifact_repo.py", line 194, in log_artifacts
+    self._upload_file(
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/store/artifact/s3_artifact_repo.py", line 165, in _upload_file
+    s3_client.upload_file(Filename=local_file, Bucket=bucket, Key=key, ExtraArgs=extra_args)
+  File "/home/airflow/.local/lib/python3.12/site-packages/boto3/s3/inject.py", line 145, in upload_file
+    return transfer.upload_file(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/boto3/s3/transfer.py", line 371, in upload_file
+    future.result()
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/futures.py", line 103, in result
+    return self._coordinator.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/futures.py", line 266, in result
+    raise self._exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/tasks.py", line 139, in __call__
+    return self._execute_main(kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/tasks.py", line 162, in _execute_main
+    return_value = self._main(**kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/upload.py", line 764, in _main
+    client.put_object(Bucket=bucket, Key=key, Body=body, **extra_args)
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/client.py", line 989, in _make_api_call
+    http, parsed_response = self._make_request(
+                            ^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/client.py", line 1015, in _make_request
+    return self._endpoint.make_request(operation_model, request_dict)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/endpoint.py", line 119, in make_request
+    return self._send_request(request_dict, operation_model)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/endpoint.py", line 198, in _send_request
+    request = self.create_request(request_dict, operation_model)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/endpoint.py", line 134, in create_request
+    self._event_emitter.emit(
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/hooks.py", line 412, in emit
+    return self._emitter.emit(aliased_event_name, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/hooks.py", line 256, in emit
+    return self._emit(event_name, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/hooks.py", line 239, in _emit
+    response = handler(**kwargs)
+               ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/signers.py", line 105, in handler
+    return self.sign(operation_name, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/signers.py", line 195, in sign
+    auth.add_auth(request)
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/auth.py", line 418, in add_auth
+    raise NoCredentialsError()
+botocore.exceptions.NoCredentialsError: Unable to locate credentials
+[2026-04-02T18:40:20.221+0000] {taskinstance.py:1205} INFO - Marking task as UP_FOR_RETRY. dag_id=bert_mental_health_quarterly_retrain, task_id=retrain_model, execution_date=20260402T181712, start_date=20260402T181742, end_date=20260402T184020
+[2026-04-02T18:40:20.235+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 23 for task retrain_model (Unable to locate credentials; 296)
+[2026-04-02T18:40:20.601+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-04-02T18:40:20.629+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T18:40:20.632+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

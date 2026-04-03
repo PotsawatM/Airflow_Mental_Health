@@ -1,0 +1,25 @@
+[2026-04-02T18:21:29.306+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T18:21:29.360+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T18:10:04+00:00 [queued]>
+[2026-04-02T18:21:29.372+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T18:10:04+00:00 [queued]>
+[2026-04-02T18:21:29.373+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-02T18:21:29.398+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-04-02 18:10:04+00:00
+[2026-04-02T18:21:29.412+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'manual__2026-04-02T18:10:04+00:00', '--job-id', '24', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp2hfaafc7']
+[2026-04-02T18:21:29.417+0000] {standard_task_runner.py:91} INFO - Job 24: Subtask retrain_model
+[2026-04-02T18:21:29.417+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=400) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T18:21:29.418+0000] {standard_task_runner.py:63} INFO - Started process 401 to run task
+[2026-04-02T18:21:29.509+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T18:10:04+00:00 [running]> on host b5e29a553b8d
+[2026-04-02T18:21:29.628+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-04-02T18:10:04+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-02T18:10:04+00:00'
+[2026-04-02T18:21:29.629+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T18:21:36.741+0000] {logging_mixin.py:188} INFO - Training device : cuda
+[2026-04-02T18:21:36.743+0000] {logging_mixin.py:188} INFO - GPU             : NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-04-02T18:21:36.744+0000] {logging_mixin.py:188} INFO - VRAM            : 6.4 GB
+[2026-04-02T18:21:36.981+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T18:21:37.476+0000] {logging_mixin.py:188} INFO - Train batches: 5582 | Val batches: 621
+[2026-04-02T18:21:37.605+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (No Production version yet)
+[2026-04-02T18:21:49.709+0000] {local_task_job_runner.py:310} WARNING - State of this instance has been externally set to failed. Terminating instance.
+[2026-04-02T18:21:49.710+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T18:21:49.714+0000] {process_utils.py:132} INFO - Sending 15 to group 401. PIDs of all processes in the group: [401]
+[2026-04-02T18:21:49.715+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 401
+[2026-04-02T18:21:49.716+0000] {taskinstance.py:2607} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-04-02T18:21:49.717+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T18:21:49.890+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=401, status='terminated', exitcode=0, started='18:21:28') (401) terminated with exit code 0

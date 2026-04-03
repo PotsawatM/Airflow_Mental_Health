@@ -1,0 +1,186 @@
+[2026-04-02T14:08:25.520+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T14:08:25.556+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T14:07:58+00:00 [queued]>
+[2026-04-02T14:08:25.565+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T14:07:58+00:00 [queued]>
+[2026-04-02T14:08:25.566+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T14:08:25.577+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-04-02 14:07:58+00:00
+[2026-04-02T14:08:25.586+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'manual__2026-04-02T14:07:58+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpw8r0d9ts']
+[2026-04-02T14:08:25.588+0000] {standard_task_runner.py:91} INFO - Job 8: Subtask retrain_model
+[2026-04-02T14:08:25.588+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=295) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T14:08:25.589+0000] {standard_task_runner.py:63} INFO - Started process 296 to run task
+[2026-04-02T14:08:25.651+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T14:07:58+00:00 [running]> on host 8cf620bd6d80
+[2026-04-02T14:08:25.736+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-04-02T14:07:58+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-02T14:07:58+00:00'
+[2026-04-02T14:08:25.738+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T14:08:30.609+0000] {logging_mixin.py:188} INFO - Training device : cuda
+[2026-04-02T14:08:30.611+0000] {logging_mixin.py:188} INFO - GPU             : NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-04-02T14:08:30.611+0000] {logging_mixin.py:188} INFO - VRAM            : 6.4 GB
+[2026-04-02T14:08:30.786+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T14:08:31.183+0000] {logging_mixin.py:188} INFO - Train batches: 5582 | Val batches: 621
+[2026-04-02T14:08:31.272+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (No Production version yet)
+[2026-04-02T14:08:32.185+0000] {logging_mixin.py:188} WARNING - Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[2026-04-02T14:08:33.609+0000] {logging_mixin.py:188} INFO - 
+── Epoch 1/3 starting ──
+[2026-04-02T14:08:50.967+0000] {logging_mixin.py:188} INFO -   [train] batch 100/5582  loss=0.9674
+[2026-04-02T14:09:06.974+0000] {logging_mixin.py:188} INFO -   [train] batch 200/5582  loss=0.8502
+[2026-04-02T14:09:23.084+0000] {logging_mixin.py:188} INFO -   [train] batch 300/5582  loss=0.4389
+[2026-04-02T14:09:39.086+0000] {logging_mixin.py:188} INFO -   [train] batch 400/5582  loss=0.9005
+[2026-04-02T14:09:55.257+0000] {logging_mixin.py:188} INFO -   [train] batch 500/5582  loss=0.6058
+[2026-04-02T14:10:11.644+0000] {logging_mixin.py:188} INFO -   [train] batch 600/5582  loss=1.0251
+[2026-04-02T14:10:28.229+0000] {logging_mixin.py:188} INFO -   [train] batch 700/5582  loss=0.5594
+[2026-04-02T14:10:44.969+0000] {logging_mixin.py:188} INFO -   [train] batch 800/5582  loss=1.0057
+[2026-04-02T14:11:01.767+0000] {logging_mixin.py:188} INFO -   [train] batch 900/5582  loss=0.3915
+[2026-04-02T14:11:18.690+0000] {logging_mixin.py:188} INFO -   [train] batch 1000/5582  loss=1.1032
+[2026-04-02T14:11:35.548+0000] {logging_mixin.py:188} INFO -   [train] batch 1100/5582  loss=0.3461
+[2026-04-02T14:11:52.822+0000] {logging_mixin.py:188} INFO -   [train] batch 1200/5582  loss=0.5673
+[2026-04-02T14:12:09.739+0000] {logging_mixin.py:188} INFO -   [train] batch 1300/5582  loss=0.9297
+[2026-04-02T14:12:26.464+0000] {logging_mixin.py:188} INFO -   [train] batch 1400/5582  loss=0.2984
+[2026-04-02T14:12:43.479+0000] {logging_mixin.py:188} INFO -   [train] batch 1500/5582  loss=0.3798
+[2026-04-02T14:13:00.259+0000] {logging_mixin.py:188} INFO -   [train] batch 1600/5582  loss=0.6060
+[2026-04-02T14:13:17.544+0000] {logging_mixin.py:188} INFO -   [train] batch 1700/5582  loss=0.0746
+[2026-04-02T14:13:34.101+0000] {logging_mixin.py:188} INFO -   [train] batch 1800/5582  loss=0.4915
+[2026-04-02T14:13:50.938+0000] {logging_mixin.py:188} INFO -   [train] batch 1900/5582  loss=0.3306
+[2026-04-02T14:14:07.724+0000] {logging_mixin.py:188} INFO -   [train] batch 2000/5582  loss=0.3859
+[2026-04-02T14:14:24.673+0000] {logging_mixin.py:188} INFO -   [train] batch 2100/5582  loss=0.3752
+[2026-04-02T14:14:41.553+0000] {logging_mixin.py:188} INFO -   [train] batch 2200/5582  loss=0.1534
+[2026-04-02T14:14:58.979+0000] {logging_mixin.py:188} INFO -   [train] batch 2300/5582  loss=0.2267
+[2026-04-02T14:15:16.100+0000] {logging_mixin.py:188} INFO -   [train] batch 2400/5582  loss=0.5949
+[2026-04-02T14:15:33.272+0000] {logging_mixin.py:188} INFO -   [train] batch 2500/5582  loss=0.2626
+[2026-04-02T14:15:50.513+0000] {logging_mixin.py:188} INFO -   [train] batch 2600/5582  loss=1.0015
+[2026-04-02T14:16:07.669+0000] {logging_mixin.py:188} INFO -   [train] batch 2700/5582  loss=0.2620
+[2026-04-02T14:16:25.167+0000] {logging_mixin.py:188} INFO -   [train] batch 2800/5582  loss=0.6972
+[2026-04-02T14:16:41.975+0000] {logging_mixin.py:188} INFO -   [train] batch 2900/5582  loss=0.5753
+[2026-04-02T14:16:58.593+0000] {logging_mixin.py:188} INFO -   [train] batch 3000/5582  loss=0.5282
+[2026-04-02T14:17:15.285+0000] {logging_mixin.py:188} INFO -   [train] batch 3100/5582  loss=0.5723
+[2026-04-02T14:17:31.588+0000] {logging_mixin.py:188} INFO -   [train] batch 3200/5582  loss=0.5292
+[2026-04-02T14:17:47.811+0000] {logging_mixin.py:188} INFO -   [train] batch 3300/5582  loss=0.4152
+[2026-04-02T14:18:03.870+0000] {logging_mixin.py:188} INFO -   [train] batch 3400/5582  loss=0.5675
+[2026-04-02T14:18:20.692+0000] {logging_mixin.py:188} INFO -   [train] batch 3500/5582  loss=0.2836
+[2026-04-02T14:18:37.538+0000] {logging_mixin.py:188} INFO -   [train] batch 3600/5582  loss=1.0311
+[2026-04-02T14:18:54.565+0000] {logging_mixin.py:188} INFO -   [train] batch 3700/5582  loss=0.8876
+[2026-04-02T14:19:11.489+0000] {logging_mixin.py:188} INFO -   [train] batch 3800/5582  loss=0.4798
+[2026-04-02T14:19:28.964+0000] {logging_mixin.py:188} INFO -   [train] batch 3900/5582  loss=0.5032
+[2026-04-02T14:19:45.622+0000] {logging_mixin.py:188} INFO -   [train] batch 4000/5582  loss=0.4120
+[2026-04-02T14:20:02.233+0000] {logging_mixin.py:188} INFO -   [train] batch 4100/5582  loss=0.3986
+[2026-04-02T14:20:18.767+0000] {logging_mixin.py:188} INFO -   [train] batch 4200/5582  loss=0.7955
+[2026-04-02T14:20:35.231+0000] {logging_mixin.py:188} INFO -   [train] batch 4300/5582  loss=0.8797
+[2026-04-02T14:20:51.656+0000] {logging_mixin.py:188} INFO -   [train] batch 4400/5582  loss=0.7481
+[2026-04-02T14:21:07.755+0000] {logging_mixin.py:188} INFO -   [train] batch 4500/5582  loss=0.7155
+[2026-04-02T14:21:23.876+0000] {logging_mixin.py:188} INFO -   [train] batch 4600/5582  loss=1.2405
+[2026-04-02T14:21:40.435+0000] {logging_mixin.py:188} INFO -   [train] batch 4700/5582  loss=0.3881
+[2026-04-02T14:21:57.062+0000] {logging_mixin.py:188} INFO -   [train] batch 4800/5582  loss=0.2116
+[2026-04-02T14:22:14.565+0000] {logging_mixin.py:188} INFO -   [train] batch 4900/5582  loss=0.8092
+[2026-04-02T14:22:31.736+0000] {logging_mixin.py:188} INFO -   [train] batch 5000/5582  loss=0.3332
+[2026-04-02T14:22:49.294+0000] {logging_mixin.py:188} INFO -   [train] batch 5100/5582  loss=0.2830
+[2026-04-02T14:23:06.502+0000] {logging_mixin.py:188} INFO -   [train] batch 5200/5582  loss=0.3427
+[2026-04-02T14:23:23.851+0000] {logging_mixin.py:188} INFO -   [train] batch 5300/5582  loss=0.2708
+[2026-04-02T14:23:41.207+0000] {logging_mixin.py:188} INFO -   [train] batch 5400/5582  loss=0.1501
+[2026-04-02T14:23:58.676+0000] {logging_mixin.py:188} INFO -   [train] batch 5500/5582  loss=0.3722
+[2026-04-02T14:24:37.978+0000] {logging_mixin.py:188} INFO - Epoch 1/3  train_loss=0.5503  val_loss=0.4510  acc=0.8172  macro_f1=0.8091
+[2026-04-02T14:24:38.712+0000] {logging_mixin.py:188} INFO - 
+── Epoch 2/3 starting ──
+[2026-04-02T14:24:56.096+0000] {logging_mixin.py:188} INFO -   [train] batch 100/5582  loss=1.0485
+[2026-04-02T14:25:13.519+0000] {logging_mixin.py:188} INFO -   [train] batch 200/5582  loss=0.1848
+[2026-04-02T14:25:30.872+0000] {logging_mixin.py:188} INFO -   [train] batch 300/5582  loss=0.7170
+[2026-04-02T14:25:48.308+0000] {logging_mixin.py:188} INFO -   [train] batch 400/5582  loss=0.2971
+[2026-04-02T14:26:05.721+0000] {logging_mixin.py:188} INFO -   [train] batch 500/5582  loss=0.3823
+[2026-04-02T14:26:23.228+0000] {logging_mixin.py:188} INFO -   [train] batch 600/5582  loss=0.2985
+[2026-04-02T14:26:40.579+0000] {logging_mixin.py:188} INFO -   [train] batch 700/5582  loss=0.7618
+[2026-04-02T14:26:58.075+0000] {logging_mixin.py:188} INFO -   [train] batch 800/5582  loss=0.3141
+[2026-04-02T14:27:15.649+0000] {logging_mixin.py:188} INFO -   [train] batch 900/5582  loss=0.1730
+[2026-04-02T14:27:33.035+0000] {logging_mixin.py:188} INFO -   [train] batch 1000/5582  loss=0.1834
+[2026-04-02T14:27:50.674+0000] {logging_mixin.py:188} INFO -   [train] batch 1100/5582  loss=0.3033
+[2026-04-02T14:28:08.177+0000] {logging_mixin.py:188} INFO -   [train] batch 1200/5582  loss=0.0728
+[2026-04-02T14:28:25.686+0000] {logging_mixin.py:188} INFO -   [train] batch 1300/5582  loss=0.1321
+[2026-04-02T14:28:43.351+0000] {logging_mixin.py:188} INFO -   [train] batch 1400/5582  loss=0.1647
+[2026-04-02T14:29:00.801+0000] {logging_mixin.py:188} INFO -   [train] batch 1500/5582  loss=0.2144
+[2026-04-02T14:29:18.292+0000] {logging_mixin.py:188} INFO -   [train] batch 1600/5582  loss=0.0413
+[2026-04-02T14:29:35.720+0000] {logging_mixin.py:188} INFO -   [train] batch 1700/5582  loss=0.3913
+[2026-04-02T14:29:53.244+0000] {logging_mixin.py:188} INFO -   [train] batch 1800/5582  loss=0.2429
+[2026-04-02T14:30:10.579+0000] {logging_mixin.py:188} INFO -   [train] batch 1900/5582  loss=0.3543
+[2026-04-02T14:30:28.241+0000] {logging_mixin.py:188} INFO -   [train] batch 2000/5582  loss=0.1618
+[2026-04-02T14:30:45.932+0000] {logging_mixin.py:188} INFO -   [train] batch 2100/5582  loss=0.2219
+[2026-04-02T14:31:03.620+0000] {logging_mixin.py:188} INFO -   [train] batch 2200/5582  loss=0.2855
+[2026-04-02T14:31:21.208+0000] {logging_mixin.py:188} INFO -   [train] batch 2300/5582  loss=0.3930
+[2026-04-02T14:31:38.722+0000] {logging_mixin.py:188} INFO -   [train] batch 2400/5582  loss=0.3834
+[2026-04-02T14:31:56.252+0000] {logging_mixin.py:188} INFO -   [train] batch 2500/5582  loss=0.5992
+[2026-04-02T14:32:13.992+0000] {logging_mixin.py:188} INFO -   [train] batch 2600/5582  loss=0.2133
+[2026-04-02T14:32:31.413+0000] {logging_mixin.py:188} INFO -   [train] batch 2700/5582  loss=1.0200
+[2026-04-02T14:32:48.864+0000] {logging_mixin.py:188} INFO -   [train] batch 2800/5582  loss=0.3464
+[2026-04-02T14:33:06.152+0000] {logging_mixin.py:188} INFO -   [train] batch 2900/5582  loss=0.5982
+[2026-04-02T14:33:23.729+0000] {logging_mixin.py:188} INFO -   [train] batch 3000/5582  loss=0.5118
+[2026-04-02T14:33:41.211+0000] {logging_mixin.py:188} INFO -   [train] batch 3100/5582  loss=0.3464
+[2026-04-02T14:33:58.645+0000] {logging_mixin.py:188} INFO -   [train] batch 3200/5582  loss=0.2445
+[2026-04-02T14:34:16.299+0000] {logging_mixin.py:188} INFO -   [train] batch 3300/5582  loss=0.4995
+[2026-04-02T14:34:33.623+0000] {logging_mixin.py:188} INFO -   [train] batch 3400/5582  loss=0.4509
+[2026-04-02T14:34:51.022+0000] {logging_mixin.py:188} INFO -   [train] batch 3500/5582  loss=0.0985
+[2026-04-02T14:35:08.445+0000] {logging_mixin.py:188} INFO -   [train] batch 3600/5582  loss=0.1026
+[2026-04-02T14:35:25.580+0000] {logging_mixin.py:188} INFO -   [train] batch 3700/5582  loss=0.4745
+[2026-04-02T14:35:43.184+0000] {logging_mixin.py:188} INFO -   [train] batch 3800/5582  loss=0.2389
+[2026-04-02T14:36:00.572+0000] {logging_mixin.py:188} INFO -   [train] batch 3900/5582  loss=0.0880
+[2026-04-02T14:36:18.039+0000] {logging_mixin.py:188} INFO -   [train] batch 4000/5582  loss=0.3917
+[2026-04-02T14:36:35.479+0000] {logging_mixin.py:188} INFO -   [train] batch 4100/5582  loss=0.1746
+[2026-04-02T14:36:52.569+0000] {logging_mixin.py:188} INFO -   [train] batch 4200/5582  loss=1.0926
+[2026-04-02T14:37:09.830+0000] {logging_mixin.py:188} INFO -   [train] batch 4300/5582  loss=0.7508
+[2026-04-02T14:37:26.827+0000] {logging_mixin.py:188} INFO -   [train] batch 4400/5582  loss=0.2915
+[2026-04-02T14:37:43.952+0000] {logging_mixin.py:188} INFO -   [train] batch 4500/5582  loss=0.4888
+[2026-04-02T14:38:00.943+0000] {logging_mixin.py:188} INFO -   [train] batch 4600/5582  loss=0.3050
+[2026-04-02T14:38:18.211+0000] {logging_mixin.py:188} INFO -   [train] batch 4700/5582  loss=1.1596
+[2026-04-02T14:38:34.700+0000] {logging_mixin.py:188} INFO -   [train] batch 4800/5582  loss=0.1124
+[2026-04-02T14:38:52.035+0000] {logging_mixin.py:188} INFO -   [train] batch 4900/5582  loss=0.3456
+[2026-04-02T14:39:09.167+0000] {logging_mixin.py:188} INFO -   [train] batch 5000/5582  loss=0.2448
+[2026-04-02T14:39:26.260+0000] {logging_mixin.py:188} INFO -   [train] batch 5100/5582  loss=0.3961
+[2026-04-02T14:39:43.528+0000] {logging_mixin.py:188} INFO -   [train] batch 5200/5582  loss=0.6523
+[2026-04-02T14:40:00.546+0000] {logging_mixin.py:188} INFO -   [train] batch 5300/5582  loss=0.5269
+[2026-04-02T14:40:17.552+0000] {logging_mixin.py:188} INFO -   [train] batch 5400/5582  loss=0.4711
+[2026-04-02T14:40:34.365+0000] {logging_mixin.py:188} INFO -   [train] batch 5500/5582  loss=0.4232
+[2026-04-02T14:41:14.625+0000] {logging_mixin.py:188} INFO - Epoch 2/3  train_loss=0.3882  val_loss=0.4089  acc=0.8377  macro_f1=0.8309
+[2026-04-02T14:41:15.474+0000] {logging_mixin.py:188} INFO - 
+── Epoch 3/3 starting ──
+[2026-04-02T14:41:33.033+0000] {logging_mixin.py:188} INFO -   [train] batch 100/5582  loss=0.1870
+[2026-04-02T14:41:50.756+0000] {logging_mixin.py:188} INFO -   [train] batch 200/5582  loss=0.4389
+[2026-04-02T14:42:08.032+0000] {logging_mixin.py:188} INFO -   [train] batch 300/5582  loss=0.1862
+[2026-04-02T14:42:25.045+0000] {logging_mixin.py:188} INFO -   [train] batch 400/5582  loss=0.2461
+[2026-04-02T14:42:42.348+0000] {logging_mixin.py:188} INFO -   [train] batch 500/5582  loss=1.1434
+[2026-04-02T14:42:59.791+0000] {logging_mixin.py:188} INFO -   [train] batch 600/5582  loss=0.0724
+[2026-04-02T14:43:16.928+0000] {logging_mixin.py:188} INFO -   [train] batch 700/5582  loss=0.3749
+[2026-04-02T14:43:33.942+0000] {logging_mixin.py:188} INFO -   [train] batch 800/5582  loss=0.0277
+[2026-04-02T14:43:51.122+0000] {logging_mixin.py:188} INFO -   [train] batch 900/5582  loss=0.6999
+[2026-04-02T14:44:08.187+0000] {logging_mixin.py:188} INFO -   [train] batch 1000/5582  loss=0.0367
+[2026-04-02T14:44:25.702+0000] {logging_mixin.py:188} INFO -   [train] batch 1100/5582  loss=0.0800
+[2026-04-02T14:44:43.274+0000] {logging_mixin.py:188} INFO -   [train] batch 1200/5582  loss=0.2855
+[2026-04-02T14:45:00.173+0000] {logging_mixin.py:188} INFO -   [train] batch 1300/5582  loss=0.3330
+[2026-04-02T14:45:03.475+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T14:45:03.478+0000] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 460, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/bert_retrain_dag.py", line 254, in retrain_model
+    train_loss += out.loss.item()
+                  ^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[2026-04-02T14:45:03.499+0000] {taskinstance.py:1205} INFO - Marking task as UP_FOR_RETRY. dag_id=bert_mental_health_quarterly_retrain, task_id=retrain_model, execution_date=20260402T140758, start_date=20260402T140825, end_date=20260402T144503
+[2026-04-02T14:45:03.525+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 8 for task retrain_model (CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+; 296)
+[2026-04-02T14:45:07.392+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-04-02T14:45:07.493+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T14:45:07.503+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

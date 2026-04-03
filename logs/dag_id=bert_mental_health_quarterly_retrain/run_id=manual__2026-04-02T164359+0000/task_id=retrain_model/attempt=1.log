@@ -1,0 +1,168 @@
+[2026-04-02T16:44:27.008+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T16:44:27.053+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T16:43:59+00:00 [queued]>
+[2026-04-02T16:44:27.064+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T16:43:59+00:00 [queued]>
+[2026-04-02T16:44:27.065+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T16:44:27.081+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-04-02 16:43:59+00:00
+[2026-04-02T16:44:27.093+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'manual__2026-04-02T16:43:59+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmplbho7r5q']
+[2026-04-02T16:44:27.097+0000] {standard_task_runner.py:91} INFO - Job 10: Subtask retrain_model
+[2026-04-02T16:44:27.098+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=295) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T16:44:27.099+0000] {standard_task_runner.py:63} INFO - Started process 296 to run task
+[2026-04-02T16:44:27.183+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T16:43:59+00:00 [running]> on host fe26868f97bb
+[2026-04-02T16:44:27.286+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-04-02T16:43:59+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-02T16:43:59+00:00'
+[2026-04-02T16:44:27.287+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T16:44:32.327+0000] {logging_mixin.py:188} INFO - Training device : cuda
+[2026-04-02T16:44:32.328+0000] {logging_mixin.py:188} INFO - GPU             : NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-04-02T16:44:32.329+0000] {logging_mixin.py:188} INFO - VRAM            : 6.4 GB
+[2026-04-02T16:44:32.595+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T16:44:33.005+0000] {logging_mixin.py:188} INFO - Train batches: 5582 | Val batches: 621
+[2026-04-02T16:44:33.113+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (No Production version yet)
+[2026-04-02T16:48:29.870+0000] {logging_mixin.py:188} WARNING - Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[2026-04-02T16:48:31.613+0000] {logging_mixin.py:188} WARNING - 2026/04/02 16:48:31 WARNING mlflow.utils.git_utils: Failed to import Git (the Git executable is probably not on your PATH), so Git SHA is not available. Error: Failed to initialize: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+[2026-04-02T16:48:31.859+0000] {logging_mixin.py:188} INFO - 
+── Epoch 1/1 starting ──
+[2026-04-02T16:48:49.753+0000] {logging_mixin.py:188} INFO -   [train] batch 100/5582  loss=0.8823
+[2026-04-02T16:49:07.162+0000] {logging_mixin.py:188} INFO -   [train] batch 200/5582  loss=1.0734
+[2026-04-02T16:49:46.327+0000] {logging_mixin.py:188} INFO -   [train] batch 300/5582  loss=0.7550
+[2026-04-02T16:50:29.076+0000] {logging_mixin.py:188} INFO -   [train] batch 400/5582  loss=0.8489
+[2026-04-02T16:51:12.532+0000] {logging_mixin.py:188} INFO -   [train] batch 500/5582  loss=1.0212
+[2026-04-02T16:51:55.426+0000] {logging_mixin.py:188} INFO -   [train] batch 600/5582  loss=0.3767
+[2026-04-02T16:52:39.260+0000] {logging_mixin.py:188} INFO -   [train] batch 700/5582  loss=0.4330
+[2026-04-02T16:53:22.339+0000] {logging_mixin.py:188} INFO -   [train] batch 800/5582  loss=0.6143
+[2026-04-02T16:54:06.271+0000] {logging_mixin.py:188} INFO -   [train] batch 900/5582  loss=0.2744
+[2026-04-02T16:54:49.564+0000] {logging_mixin.py:188} INFO -   [train] batch 1000/5582  loss=0.7577
+[2026-04-02T16:55:33.601+0000] {logging_mixin.py:188} INFO -   [train] batch 1100/5582  loss=0.5436
+[2026-04-02T16:56:17.117+0000] {logging_mixin.py:188} INFO -   [train] batch 1200/5582  loss=0.2969
+[2026-04-02T16:57:01.549+0000] {logging_mixin.py:188} INFO -   [train] batch 1300/5582  loss=0.7652
+[2026-04-02T16:57:45.250+0000] {logging_mixin.py:188} INFO -   [train] batch 1400/5582  loss=0.6338
+[2026-04-02T16:58:29.615+0000] {logging_mixin.py:188} INFO -   [train] batch 1500/5582  loss=0.5845
+[2026-04-02T16:59:13.387+0000] {logging_mixin.py:188} INFO -   [train] batch 1600/5582  loss=0.3598
+[2026-04-02T16:59:57.835+0000] {logging_mixin.py:188} INFO -   [train] batch 1700/5582  loss=0.5262
+[2026-04-02T17:00:41.713+0000] {logging_mixin.py:188} INFO -   [train] batch 1800/5582  loss=0.4335
+[2026-04-02T17:01:26.263+0000] {logging_mixin.py:188} INFO -   [train] batch 1900/5582  loss=0.4137
+[2026-04-02T17:02:10.019+0000] {logging_mixin.py:188} INFO -   [train] batch 2000/5582  loss=0.7664
+[2026-04-02T17:02:54.506+0000] {logging_mixin.py:188} INFO -   [train] batch 2100/5582  loss=0.3792
+[2026-04-02T17:03:38.385+0000] {logging_mixin.py:188} INFO -   [train] batch 2200/5582  loss=0.3119
+[2026-04-02T17:04:23.073+0000] {logging_mixin.py:188} INFO -   [train] batch 2300/5582  loss=0.3278
+[2026-04-02T17:05:07.181+0000] {logging_mixin.py:188} INFO -   [train] batch 2400/5582  loss=0.2825
+[2026-04-02T17:05:51.774+0000] {logging_mixin.py:188} INFO -   [train] batch 2500/5582  loss=0.6490
+[2026-04-02T17:06:35.845+0000] {logging_mixin.py:188} INFO -   [train] batch 2600/5582  loss=0.1901
+[2026-04-02T17:07:20.444+0000] {logging_mixin.py:188} INFO -   [train] batch 2700/5582  loss=0.4309
+[2026-04-02T17:08:04.277+0000] {logging_mixin.py:188} INFO -   [train] batch 2800/5582  loss=0.9008
+[2026-04-02T17:08:48.767+0000] {logging_mixin.py:188} INFO -   [train] batch 2900/5582  loss=0.3247
+[2026-04-02T17:09:32.526+0000] {logging_mixin.py:188} INFO -   [train] batch 3000/5582  loss=0.4849
+[2026-04-02T17:10:17.110+0000] {logging_mixin.py:188} INFO -   [train] batch 3100/5582  loss=0.6814
+[2026-04-02T17:11:01.122+0000] {logging_mixin.py:188} INFO -   [train] batch 3200/5582  loss=0.3719
+[2026-04-02T17:11:45.933+0000] {logging_mixin.py:188} INFO -   [train] batch 3300/5582  loss=0.8061
+[2026-04-02T17:12:21.148+0000] {logging_mixin.py:188} INFO -   [train] batch 3400/5582  loss=0.4177
+[2026-04-02T17:12:39.704+0000] {logging_mixin.py:188} INFO -   [train] batch 3500/5582  loss=0.3635
+[2026-04-02T17:12:57.714+0000] {logging_mixin.py:188} INFO -   [train] batch 3600/5582  loss=0.8936
+[2026-04-02T17:13:16.332+0000] {logging_mixin.py:188} INFO -   [train] batch 3700/5582  loss=0.3188
+[2026-04-02T17:13:34.410+0000] {logging_mixin.py:188} INFO -   [train] batch 3800/5582  loss=0.2125
+[2026-04-02T17:13:52.316+0000] {logging_mixin.py:188} INFO -   [train] batch 3900/5582  loss=0.1973
+[2026-04-02T17:14:10.262+0000] {logging_mixin.py:188} INFO -   [train] batch 4000/5582  loss=0.5296
+[2026-04-02T17:14:27.675+0000] {logging_mixin.py:188} INFO -   [train] batch 4100/5582  loss=0.3363
+[2026-04-02T17:14:46.217+0000] {logging_mixin.py:188} INFO -   [train] batch 4200/5582  loss=0.6723
+[2026-04-02T17:15:04.238+0000] {logging_mixin.py:188} INFO -   [train] batch 4300/5582  loss=0.5775
+[2026-04-02T17:15:21.978+0000] {logging_mixin.py:188} INFO -   [train] batch 4400/5582  loss=0.6279
+[2026-04-02T17:15:40.638+0000] {logging_mixin.py:188} INFO -   [train] batch 4500/5582  loss=0.6314
+[2026-04-02T17:15:58.386+0000] {logging_mixin.py:188} INFO -   [train] batch 4600/5582  loss=0.3491
+[2026-04-02T17:16:16.387+0000] {logging_mixin.py:188} INFO -   [train] batch 4700/5582  loss=0.2801
+[2026-04-02T17:16:34.399+0000] {logging_mixin.py:188} INFO -   [train] batch 4800/5582  loss=0.5840
+[2026-04-02T17:16:50.916+0000] {logging_mixin.py:188} INFO -   [train] batch 4900/5582  loss=0.7085
+[2026-04-02T17:17:07.897+0000] {logging_mixin.py:188} INFO -   [train] batch 5000/5582  loss=0.3753
+[2026-04-02T17:17:24.715+0000] {logging_mixin.py:188} INFO -   [train] batch 5100/5582  loss=0.2049
+[2026-04-02T17:17:42.308+0000] {logging_mixin.py:188} INFO -   [train] batch 5200/5582  loss=1.4415
+[2026-04-02T17:17:58.171+0000] {logging_mixin.py:188} INFO -   [train] batch 5300/5582  loss=0.3860
+[2026-04-02T17:18:14.724+0000] {logging_mixin.py:188} INFO -   [train] batch 5400/5582  loss=0.5030
+[2026-04-02T17:18:31.412+0000] {logging_mixin.py:188} INFO -   [train] batch 5500/5582  loss=0.5211
+[2026-04-02T17:19:09.602+0000] {logging_mixin.py:188} INFO - Epoch 1/1  train_loss=0.5694  val_loss=0.4640  acc=0.8117  macro_f1=0.8021
+[2026-04-02T17:19:10.805+0000] {logging_mixin.py:188} WARNING - 2026/04/02 17:19:10 WARNING mlflow.utils.requirements_utils: Found torch version (2.2.2+cu121) contains a local version label (+cu121). MLflow logged a pip requirement for this package as 'torch==2.2.2' without the local version label to make it installable from PyPI. To specify pip requirements containing local version labels, please use `conda_env` or `pip_requirements`.
+[2026-04-02T17:19:19.696+0000] {logging_mixin.py:188} WARNING - 2026/04/02 17:19:19 WARNING mlflow.utils.requirements_utils: Found torch version (2.2.2+cu121) contains a local version label (+cu121). MLflow logged a pip requirement for this package as 'torch==2.2.2' without the local version label to make it installable from PyPI. To specify pip requirements containing local version labels, please use `conda_env` or `pip_requirements`.
+[2026-04-02T17:19:20.160+0000] {credentials.py:1147} INFO - Found credentials in environment variables.
+[2026-04-02T17:19:20.962+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T17:19:20.963+0000] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/boto3/s3/transfer.py", line 371, in upload_file
+    future.result()
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/futures.py", line 103, in result
+    return self._coordinator.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/futures.py", line 266, in result
+    raise self._exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/tasks.py", line 139, in __call__
+    return self._execute_main(kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/tasks.py", line 162, in _execute_main
+    return_value = self._main(**kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/s3transfer/upload.py", line 764, in _main
+    client.put_object(Bucket=bucket, Key=key, Body=body, **extra_args)
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/client.py", line 553, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/botocore/client.py", line 1009, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.exceptions.ClientError: An error occurred (InvalidAccessKeyId) when calling the PutObject operation: The AWS Access Key Id you provided does not exist in our records.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 460, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/bert_retrain_dag.py", line 306, in retrain_model
+    mlflow.pytorch.log_model(
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/pytorch/__init__.py", line 298, in log_model
+    return Model.log(
+           ^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/models/model.py", line 656, in log
+    mlflow.tracking.fluent.log_artifacts(local_path, mlflow_model.artifact_path, run_id)
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/tracking/fluent.py", line 1096, in log_artifacts
+    MlflowClient().log_artifacts(run_id, local_dir, artifact_path)
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/tracking/client.py", line 1242, in log_artifacts
+    self._tracking_client.log_artifacts(run_id, local_dir, artifact_path)
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/tracking/_tracking_service/client.py", line 570, in log_artifacts
+    self._get_artifact_repo(run_id).log_artifacts(local_dir, artifact_path)
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/store/artifact/s3_artifact_repo.py", line 194, in log_artifacts
+    self._upload_file(
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/store/artifact/s3_artifact_repo.py", line 165, in _upload_file
+    s3_client.upload_file(Filename=local_file, Bucket=bucket, Key=key, ExtraArgs=extra_args)
+  File "/home/airflow/.local/lib/python3.12/site-packages/boto3/s3/inject.py", line 145, in upload_file
+    return transfer.upload_file(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/boto3/s3/transfer.py", line 377, in upload_file
+    raise S3UploadFailedError(
+boto3.exceptions.S3UploadFailedError: Failed to upload /tmp/tmpjn479fjh/model/requirements.txt to cu-guessing-engineering-dvc/mlflow-artifacts/3/83b2319ed5334409bdb7156e9e7df475/artifacts/model/requirements.txt: An error occurred (InvalidAccessKeyId) when calling the PutObject operation: The AWS Access Key Id you provided does not exist in our records.
+[2026-04-02T17:19:20.982+0000] {taskinstance.py:1205} INFO - Marking task as UP_FOR_RETRY. dag_id=bert_mental_health_quarterly_retrain, task_id=retrain_model, execution_date=20260402T164359, start_date=20260402T164427, end_date=20260402T171920
+[2026-04-02T17:19:20.998+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 10 for task retrain_model (Failed to upload /tmp/tmpjn479fjh/model/requirements.txt to cu-guessing-engineering-dvc/mlflow-artifacts/3/83b2319ed5334409bdb7156e9e7df475/artifacts/model/requirements.txt: An error occurred (InvalidAccessKeyId) when calling the PutObject operation: The AWS Access Key Id you provided does not exist in our records.; 296)
+[2026-04-02T17:19:21.351+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-04-02T17:19:21.390+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T17:19:21.392+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

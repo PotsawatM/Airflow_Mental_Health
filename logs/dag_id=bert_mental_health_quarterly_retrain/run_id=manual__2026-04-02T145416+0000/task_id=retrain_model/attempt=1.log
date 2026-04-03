@@ -1,0 +1,80 @@
+[2026-04-02T14:54:41.431+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T14:54:41.482+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T14:54:16+00:00 [queued]>
+[2026-04-02T14:54:41.493+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T14:54:16+00:00 [queued]>
+[2026-04-02T14:54:41.494+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T14:54:41.512+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-04-02 14:54:16+00:00
+[2026-04-02T14:54:41.524+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'manual__2026-04-02T14:54:16+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpp9uj62jz']
+[2026-04-02T14:54:41.527+0000] {standard_task_runner.py:91} INFO - Job 10: Subtask retrain_model
+[2026-04-02T14:54:41.528+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=340) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T14:54:41.529+0000] {standard_task_runner.py:63} INFO - Started process 341 to run task
+[2026-04-02T14:54:41.613+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T14:54:16+00:00 [running]> on host e6b711648cf6
+[2026-04-02T14:54:41.718+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-04-02T14:54:16+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-02T14:54:16+00:00'
+[2026-04-02T14:54:41.719+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T14:54:47.173+0000] {logging_mixin.py:188} INFO - Training device : cpu
+[2026-04-02T14:54:47.175+0000] {logging_mixin.py:188} INFO - GPU             : cpu
+[2026-04-02T14:54:47.408+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T14:54:48.808+0000] {logging_mixin.py:188} INFO - Train batches: 5582 | Val batches: 621
+[2026-04-02T14:54:48.926+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (No Production version yet)
+[2026-04-02T14:55:53.465+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-02T14:55:53.471+0000] {process_utils.py:132} INFO - Sending 15 to group 341. PIDs of all processes in the group: [341]
+[2026-04-02T14:55:53.472+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 341
+[2026-04-02T14:55:53.474+0000] {taskinstance.py:2607} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-04-02T14:55:53.475+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T14:55:53.497+0000] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/opt/airflow/dags/bert_retrain_dag.py", line 205, in retrain_model
+    raise Exception("No Production version yet")
+Exception: No Production version yet
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 460, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/bert_retrain_dag.py", line 208, in retrain_model
+    model = AutoModelForSequenceClassification.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 563, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/transformers/modeling_utils.py", line 3190, in from_pretrained
+    resolved_archive_file = cached_file(pretrained_model_name_or_path, filename, **cached_file_kwargs)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/transformers/utils/hub.py", line 398, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1174, in _hf_hub_download_to_cache_dir
+    with WeakFileLock(lock_path):
+  File "/usr/local/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/huggingface_hub/utils/_fixes.py", line 109, in WeakFileLock
+    lock.acquire(timeout=min(log_interval, timeout - elapsed_time) if timeout else log_interval)
+  File "/home/airflow/.local/lib/python3.12/site-packages/filelock/_api.py", line 274, in acquire
+    time.sleep(poll_interval)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 2609, in signal_handler
+    raise AirflowTaskTerminated("Task received SIGTERM signal")
+airflow.exceptions.AirflowTaskTerminated: Task received SIGTERM signal
+[2026-04-02T14:55:53.518+0000] {taskinstance.py:1205} INFO - Marking task as UP_FOR_RETRY. dag_id=bert_mental_health_quarterly_retrain, task_id=retrain_model, execution_date=20260402T145416, start_date=20260402T145441, end_date=20260402T145553
+[2026-04-02T14:55:53.648+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=341, status='terminated', exitcode=2, started='14:54:41') (341) terminated with exit code 2
+[2026-04-02T14:55:53.649+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 143
+[2026-04-02T14:55:53.674+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check

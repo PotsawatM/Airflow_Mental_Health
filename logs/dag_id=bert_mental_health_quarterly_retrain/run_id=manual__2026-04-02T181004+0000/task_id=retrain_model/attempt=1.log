@@ -1,0 +1,89 @@
+[2026-04-02T18:10:37.055+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T18:10:37.098+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T18:10:04+00:00 [queued]>
+[2026-04-02T18:10:37.109+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T18:10:04+00:00 [queued]>
+[2026-04-02T18:10:37.110+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T18:10:37.126+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-04-02 18:10:04+00:00
+[2026-04-02T18:10:37.143+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'manual__2026-04-02T18:10:04+00:00', '--job-id', '19', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp0eoi1g0m']
+[2026-04-02T18:10:37.147+0000] {standard_task_runner.py:91} INFO - Job 19: Subtask retrain_model
+[2026-04-02T18:10:37.147+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=296) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T18:10:37.148+0000] {standard_task_runner.py:63} INFO - Started process 297 to run task
+[2026-04-02T18:10:37.225+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model manual__2026-04-02T18:10:04+00:00 [running]> on host 1518b588956f
+[2026-04-02T18:10:37.336+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-04-02T18:10:04+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-02T18:10:04+00:00'
+[2026-04-02T18:10:37.337+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T18:10:44.167+0000] {logging_mixin.py:188} INFO - Training device : cuda
+[2026-04-02T18:10:44.169+0000] {logging_mixin.py:188} INFO - GPU             : NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-04-02T18:10:44.170+0000] {logging_mixin.py:188} INFO - VRAM            : 6.4 GB
+[2026-04-02T18:10:44.443+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T18:10:48.166+0000] {logging_mixin.py:188} INFO - Train batches: 11163 | Val batches: 1241
+[2026-04-02T18:10:48.271+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (No Production version yet)
+[2026-04-02T18:14:47.603+0000] {logging_mixin.py:188} WARNING - Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[2026-04-02T18:14:49.606+0000] {logging_mixin.py:188} INFO - 
+── Epoch 1/3 starting ──
+[2026-04-02T18:15:03.397+0000] {logging_mixin.py:188} INFO -   [train] batch 100/11163  loss=0.6602
+[2026-04-02T18:15:16.778+0000] {logging_mixin.py:188} INFO -   [train] batch 200/11163  loss=0.9821
+[2026-04-02T18:15:30.072+0000] {logging_mixin.py:188} INFO -   [train] batch 300/11163  loss=0.5994
+[2026-04-02T18:15:41.988+0000] {logging_mixin.py:188} INFO -   [train] batch 400/11163  loss=0.3251
+[2026-04-02T18:15:55.966+0000] {logging_mixin.py:188} INFO -   [train] batch 500/11163  loss=0.8864
+[2026-04-02T18:16:12.280+0000] {logging_mixin.py:188} INFO -   [train] batch 600/11163  loss=0.3302
+[2026-04-02T18:16:25.542+0000] {logging_mixin.py:188} INFO -   [train] batch 700/11163  loss=1.2690
+[2026-04-02T18:16:28.390+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-02T18:16:28.398+0000] {process_utils.py:132} INFO - Sending 15 to group 297. PIDs of all processes in the group: [297]
+[2026-04-02T18:16:28.400+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 297
+[2026-04-02T18:16:28.405+0000] {taskinstance.py:2607} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-04-02T18:16:28.588+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T18:16:28.609+0000] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 460, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/bert_retrain_dag.py", line 244, in retrain_model
+    for i, batch in enumerate(train_loader):
+  File "/home/airflow/.local/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 631, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 675, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/torch/utils/data/_utils/fetch.py", line 51, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "/opt/airflow/dags/src/dataset.py", line 31, in __getitem__
+    encoding = self.tokenizer(
+               ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2872, in __call__
+    encodings = self._call_one(text=text, text_pair=text_pair, **all_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2978, in _call_one
+    return self.encode_plus(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 3051, in encode_plus
+    return self._encode_plus(
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/transformers/tokenization_utils_fast.py", line 576, in _encode_plus
+    batched_output = self._batch_encode_plus(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/transformers/tokenization_utils_fast.py", line 517, in _batch_encode_plus
+    self._convert_encoding(
+  File "/home/airflow/.local/lib/python3.12/site-packages/transformers/tokenization_utils_fast.py", line 267, in _convert_encoding
+    def _convert_encoding(
+    
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 2609, in signal_handler
+    raise AirflowTaskTerminated("Task received SIGTERM signal")
+airflow.exceptions.AirflowTaskTerminated: Task received SIGTERM signal
+[2026-04-02T18:16:28.632+0000] {taskinstance.py:1205} INFO - Marking task as UP_FOR_RETRY. dag_id=bert_mental_health_quarterly_retrain, task_id=retrain_model, execution_date=20260402T181004, start_date=20260402T181037, end_date=20260402T181628
+[2026-04-02T18:16:28.988+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=297, status='terminated', exitcode=2, started='18:10:36') (297) terminated with exit code 2
+[2026-04-02T18:16:28.989+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 143
+[2026-04-02T18:16:29.022+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check

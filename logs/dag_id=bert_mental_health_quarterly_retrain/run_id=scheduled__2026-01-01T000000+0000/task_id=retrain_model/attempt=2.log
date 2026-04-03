@@ -1,0 +1,368 @@
+[2026-04-01T14:24:54.835+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T14:24:54.889+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T14:24:54.901+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T14:24:54.902+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-01T14:24:54.920+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-01 00:00:00+00:00
+[2026-04-01T14:24:54.934+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=207) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T14:24:54.931+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpfc49el_0']
+[2026-04-01T14:24:54.936+0000] {standard_task_runner.py:63} INFO - Started process 208 to run task
+[2026-04-01T14:24:54.936+0000] {standard_task_runner.py:91} INFO - Job 7: Subtask retrain_model
+[2026-04-01T14:24:55.034+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [running]> on host b5734c18a8b4
+[2026-04-01T14:24:55.170+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T14:24:55.172+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T14:25:08.739+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=4, connect=4, read=5, redirect=5, status=5)) after connection broken by 'NameResolutionError("HTTPConnection(host='mlflow', port=5000): Failed to resolve 'mlflow' ([Errno -3] Temporary failure in name resolution)")': /api/2.0/mlflow/experiments/get-by-name?experiment_name=bert-mental-health-retrain
+[2026-04-01T14:25:20.336+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=3, connect=3, read=5, redirect=5, status=5)) after connection broken by 'NameResolutionError("HTTPConnection(host='mlflow', port=5000): Failed to resolve 'mlflow' ([Errno -3] Temporary failure in name resolution)")': /api/2.0/mlflow/experiments/get-by-name?experiment_name=bert-mental-health-retrain
+[2026-04-01T14:25:36.631+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=2, connect=2, read=5, redirect=5, status=5)) after connection broken by 'NameResolutionError("HTTPConnection(host='mlflow', port=5000): Failed to resolve 'mlflow' ([Errno -3] Temporary failure in name resolution)")': /api/2.0/mlflow/experiments/get-by-name?experiment_name=bert-mental-health-retrain
+[2026-04-01T14:25:59.641+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=1, connect=1, read=5, redirect=5, status=5)) after connection broken by 'NameResolutionError("HTTPConnection(host='mlflow', port=5000): Failed to resolve 'mlflow' ([Errno -3] Temporary failure in name resolution)")': /api/2.0/mlflow/experiments/get-by-name?experiment_name=bert-mental-health-retrain
+[2026-04-01T14:26:06.051+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-01T14:26:06.060+0000] {process_utils.py:132} INFO - Sending 15 to group 208. PIDs of all processes in the group: [208]
+[2026-04-01T14:26:06.064+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 208
+[2026-04-01T23:15:42.782+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T23:15:42.896+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T23:15:42.911+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T23:15:42.912+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-01T23:15:42.930+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-01 00:00:00+00:00
+[2026-04-01T23:15:42.941+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmphnlxtb71']
+[2026-04-01T23:15:42.944+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=3666) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T23:15:42.945+0000] {standard_task_runner.py:91} INFO - Job 5: Subtask retrain_model
+[2026-04-01T23:15:42.945+0000] {standard_task_runner.py:63} INFO - Started process 3667 to run task
+[2026-04-01T23:15:43.048+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [running]> on host d083d19bd9bb
+[2026-04-01T23:15:43.163+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T23:15:43.165+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T23:15:50.708+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-01T23:15:49.812+0000] {logging_mixin.py:188} WARNING - Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[2026-04-01T23:15:51.271+0000] {logging_mixin.py:188} WARNING - 2026/04/01 23:15:51 WARNING mlflow.utils.git_utils: Failed to import Git (the Git executable is probably not on your PATH), so Git SHA is not available. Error: Failed to initialize: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+[2026-04-01T23:37:24.313+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-01T23:37:24.333+0000] {process_utils.py:132} INFO - Sending 15 to group 3667. PIDs of all processes in the group: [3667]
+[2026-04-01T23:37:24.401+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 3667
+[2026-04-01T23:37:25.254+0000] {taskinstance.py:2607} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-04-02T00:01:58.210+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T00:01:58.262+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T00:01:58.275+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T00:01:58.276+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-02T00:01:58.294+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-01 00:00:00+00:00
+[2026-04-02T00:01:58.309+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=353) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T00:01:58.306+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp1012175o']
+[2026-04-02T00:01:58.310+0000] {standard_task_runner.py:63} INFO - Started process 354 to run task
+[2026-04-02T00:01:58.310+0000] {standard_task_runner.py:91} INFO - Job 5: Subtask retrain_model
+[2026-04-02T00:01:58.394+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [running]> on host 9787a47fee55
+[2026-04-02T00:01:58.496+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T00:01:58.498+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T00:02:23.430+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=4, connect=4, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError("HTTPConnection(host='ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/experiments/search
+[2026-04-02T00:02:48.523+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=3, connect=3, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError("HTTPConnection(host='ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/experiments/search
+[2026-04-02T00:03:17.515+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=2, connect=2, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError("HTTPConnection(host='ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/experiments/search
+[2026-04-02T00:03:54.933+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=1, connect=1, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError("HTTPConnection(host='ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/experiments/search
+[2026-04-02T00:04:45.511+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=0, connect=0, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError("HTTPConnection(host='ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/experiments/search
+[2026-04-02T00:04:58.337+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-02T00:04:58.351+0000] {process_utils.py:132} INFO - Sending 15 to group 354. PIDs of all processes in the group: [354]
+[2026-04-02T00:04:58.370+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 354
+[2026-04-02T00:04:58.372+0000] {taskinstance.py:2607} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-04-02T00:04:58.373+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T00:04:58.397+0000] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 460, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/bert_retrain_dag.py", line 128, in retrain_model
+    _deleted = _client.search_experiments(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/tracking/client.py", line 470, in search_experiments
+    return self._tracking_client.search_experiments(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/tracking/_tracking_service/client.py", line 210, in search_experiments
+    return self.store.search_experiments(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/store/tracking/rest_store.py", line 79, in search_experiments
+    response_proto = self._call_endpoint(SearchExperiments, req_body)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/store/tracking/rest_store.py", line 60, in _call_endpoint
+    return call_endpoint(self.get_host_creds(), endpoint, method, json_body, response_proto)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/utils/rest_utils.py", line 289, in call_endpoint
+    response = http_request(**call_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/utils/rest_utils.py", line 128, in http_request
+    return _get_http_response_with_retries(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/mlflow/utils/request_utils.py", line 228, in _get_http_response_with_retries
+    return session.request(method, url, allow_redirects=allow_redirects, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/requests/sessions.py", line 592, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/requests/sessions.py", line 706, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/requests/adapters.py", line 645, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/urllib3/connectionpool.py", line 871, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/urllib3/connectionpool.py", line 871, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/urllib3/connectionpool.py", line 871, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 2 more times]
+  File "/home/airflow/.local/lib/python3.12/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/urllib3/connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "/home/airflow/.local/lib/python3.12/site-packages/urllib3/connection.py", line 500, in request
+    self.endheaders()
+  File "/usr/local/lib/python3.12/http/client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/local/lib/python3.12/http/client.py", line 1085, in _send_output
+    self.send(msg)
+  File "/usr/local/lib/python3.12/http/client.py", line 1029, in send
+    self.connect()
+  File "/home/airflow/.local/lib/python3.12/site-packages/urllib3/connection.py", line 331, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 2609, in signal_handler
+    raise AirflowTaskTerminated("Task received SIGTERM signal")
+airflow.exceptions.AirflowTaskTerminated: Task received SIGTERM signal
+[2026-04-02T00:04:58.417+0000] {taskinstance.py:1205} INFO - Marking task as FAILED. dag_id=bert_mental_health_quarterly_retrain, task_id=retrain_model, execution_date=20260101T000000, start_date=20260402T000158, end_date=20260402T000458
+[2026-04-02T00:04:58.593+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=354, status='terminated', exitcode=2, started='00:01:57') (354) terminated with exit code 2
+[2026-04-02T00:04:58.594+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 143
+[2026-04-02T00:04:58.630+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T04:34:42.006+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T04:34:42.040+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T04:34:42.050+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T04:34:42.050+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-02T04:34:42.063+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-01 00:00:00+00:00
+[2026-04-02T04:34:42.072+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '40', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpf631u8vs']
+[2026-04-02T04:34:42.075+0000] {standard_task_runner.py:91} INFO - Job 40: Subtask retrain_model
+[2026-04-02T04:34:42.075+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=172) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T04:34:42.077+0000] {standard_task_runner.py:63} INFO - Started process 179 to run task
+[2026-04-02T04:34:42.152+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [running]> on host a685d7d4f75a
+[2026-04-02T04:34:42.250+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T04:34:42.252+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T04:34:49.106+0000] {logging_mixin.py:188} INFO - Restored deleted MLflow experiment 'bert-mental-health-retrain'
+[2026-04-02T04:34:49.267+0000] {logging_mixin.py:188} INFO - Training device: cuda
+[2026-04-02T04:34:49.313+0000] {logging_mixin.py:188} INFO - GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-04-02T04:34:49.646+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T04:35:05.308+0000] {logging_mixin.py:188} WARNING - Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[2026-04-02T04:35:06.713+0000] {logging_mixin.py:188} WARNING - 2026/04/02 04:35:06 WARNING mlflow.utils.git_utils: Failed to import Git (the Git executable is probably not on your PATH), so Git SHA is not available. Error: Failed to initialize: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+[2026-04-02T05:07:36.567+0000] {logging_mixin.py:188} INFO - Epoch 1/5  train_loss=0.5629  val_loss=0.4591  acc=0.8119  macro_f1=0.7998
+[2026-04-02T05:40:18.731+0000] {logging_mixin.py:188} INFO - Epoch 2/5  train_loss=0.3959  val_loss=0.4377  acc=0.8242  macro_f1=0.8119
+[2026-04-02T06:13:44.535+0000] {logging_mixin.py:188} INFO - Epoch 3/5  train_loss=0.2943  val_loss=0.4499  acc=0.8258  macro_f1=0.8147
+[2026-04-02T06:29:47.058+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-02T06:29:47.224+0000] {process_utils.py:132} INFO - Sending 15 to group 179. PIDs of all processes in the group: [179]
+[2026-04-02T06:29:47.228+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 179
+[2026-04-02T09:22:25.701+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T09:22:25.736+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T09:22:25.746+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T09:22:25.748+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-02T09:22:25.760+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-01 00:00:00+00:00
+[2026-04-02T09:22:25.768+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '35', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpminwst6a']
+[2026-04-02T09:22:25.770+0000] {standard_task_runner.py:91} INFO - Job 35: Subtask retrain_model
+[2026-04-02T09:22:25.771+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=192) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T09:22:25.771+0000] {standard_task_runner.py:63} INFO - Started process 198 to run task
+[2026-04-02T09:22:25.847+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [running]> on host ebdb5480f4c1
+[2026-04-02T09:22:25.937+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T09:22:25.938+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T09:22:32.682+0000] {logging_mixin.py:188} INFO - Training device : cuda
+[2026-04-02T09:22:32.684+0000] {logging_mixin.py:188} INFO - GPU             : NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-04-02T09:22:32.684+0000] {logging_mixin.py:188} INFO - VRAM            : 6.4 GB
+[2026-04-02T09:22:32.972+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T09:22:33.381+0000] {logging_mixin.py:188} WARNING - /opt/***/dags/bert_retrain_dag.py:173 FutureWarning: ``mlflow.tracking.client.MlflowClient.get_latest_versions`` is deprecated since 2.9.0. Model registry stages will be removed in a future major release. To learn more about the deprecation of model registry stages, see our migration guide here: https://mlflow.org/docs/2.12.1/model-registry.html#migrating-from-stages
+[2026-04-02T09:22:33.470+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (RESOURCE_DOES_NOT_EXIST: Registered Model with name=bert-mental-health not found)
+[2026-04-02T09:22:34.376+0000] {logging_mixin.py:188} WARNING - Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[2026-04-02T09:22:35.729+0000] {logging_mixin.py:188} WARNING - 2026/04/02 09:22:35 WARNING mlflow.utils.git_utils: Failed to import Git (the Git executable is probably not on your PATH), so Git SHA is not available. Error: Failed to initialize: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+[2026-04-02T09:38:09.871+0000] {logging_mixin.py:188} INFO - Epoch 1/5  train_loss=0.5609  val_loss=0.4490  acc=0.8172  macro_f1=0.8110
+[2026-04-02T09:54:06.380+0000] {logging_mixin.py:188} INFO - Epoch 2/5  train_loss=0.3918  val_loss=0.4791  acc=0.8023  macro_f1=0.7943
+[2026-04-02T10:10:10.850+0000] {logging_mixin.py:188} INFO - Epoch 3/5  train_loss=0.2864  val_loss=0.4773  acc=0.8295  macro_f1=0.8181
+[2026-04-02T10:16:30.053+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T10:16:30.059+0000] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 460, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/bert_retrain_dag.py", line 222, in retrain_model
+    batch["input_ids"].to(device),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: unknown error
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[2026-04-02T10:16:30.114+0000] {taskinstance.py:1205} INFO - Marking task as FAILED. dag_id=bert_mental_health_quarterly_retrain, task_id=retrain_model, execution_date=20260101T000000, start_date=20260402T092225, end_date=20260402T101630
+[2026-04-02T10:16:30.169+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 35 for task retrain_model (CUDA error: unknown error
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+; 198)
+[2026-04-02T10:16:30.851+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-04-02T10:16:30.925+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T10:16:30.934+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T10:38:15.724+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T10:38:15.758+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:38:15.770+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:38:15.771+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-02T10:38:15.786+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-01 00:00:00+00:00
+[2026-04-02T10:38:15.795+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpja50srse']
+[2026-04-02T10:38:15.798+0000] {standard_task_runner.py:91} INFO - Job 6: Subtask retrain_model
+[2026-04-02T10:38:15.798+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=192) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T10:38:15.799+0000] {standard_task_runner.py:63} INFO - Started process 198 to run task
+[2026-04-02T10:38:15.863+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [running]> on host 1db59ccd1e56
+[2026-04-02T10:38:15.955+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T10:38:15.958+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T10:38:30.214+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=4, connect=4, read=5, redirect=5, status=5)) after connection broken by 'NameResolutionError("HTTPConnection(host='ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com', port=80): Failed to resolve 'ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com' ([Errno -3] Temporary failure in name resolution)")': /api/2.0/mlflow/experiments/search
+[2026-04-02T10:38:36.981+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=3, connect=3, read=5, redirect=5, status=5)) after connection broken by 'NameResolutionError("HTTPConnection(host='ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com', port=80): Failed to resolve 'ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com' ([Errno -2] Name or service not known)")': /api/2.0/mlflow/experiments/search
+[2026-04-02T10:38:43.444+0000] {connectionpool.py:868} WARNING - Retrying (Retry(total=2, connect=2, read=5, redirect=5, status=5)) after connection broken by 'NameResolutionError("HTTPConnection(host='ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com', port=80): Failed to resolve 'ec2-18-136-206-38.ap-southeast-1.compute.amazonaws.com' ([Errno -2] Name or service not known)")': /api/2.0/mlflow/experiments/search
+[2026-04-02T10:38:43.759+0000] {logging_mixin.py:188} INFO - Training device : cuda
+[2026-04-02T10:38:43.759+0000] {logging_mixin.py:188} INFO - GPU             : NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-04-02T10:38:43.760+0000] {logging_mixin.py:188} INFO - VRAM            : 6.4 GB
+[2026-04-02T10:38:44.055+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T10:38:44.440+0000] {logging_mixin.py:188} WARNING - /opt/***/dags/bert_retrain_dag.py:173 FutureWarning: ``mlflow.tracking.client.MlflowClient.get_latest_versions`` is deprecated since 2.9.0. Model registry stages will be removed in a future major release. To learn more about the deprecation of model registry stages, see our migration guide here: https://mlflow.org/docs/2.12.1/model-registry.html#migrating-from-stages
+[2026-04-02T10:38:44.521+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (RESOURCE_DOES_NOT_EXIST: Registered Model with name=bert-mental-health not found)
+[2026-04-02T10:41:19.306+0000] {local_task_job_runner.py:288} WARNING - Recorded pid 289 does not match the current pid 198
+[2026-04-02T10:41:19.308+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T10:41:19.310+0000] {process_utils.py:132} INFO - Sending 15 to group 198. PIDs of all processes in the group: [198]
+[2026-04-02T10:41:19.311+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 198
+[2026-04-02T10:42:19.841+0000] {process_utils.py:150} WARNING - process psutil.Process(pid=198, name='airflow task ru', status='sleeping', started='10:38:15') did not respond to SIGTERM. Trying SIGKILL
+[2026-04-02T10:42:19.844+0000] {process_utils.py:87} INFO - Sending the signal 9 to group 198
+[2026-04-02T10:42:20.030+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=198, name='airflow task ru', status='terminated', exitcode=<Negsignal.SIGKILL: -9>, started='10:38:15') (198) terminated with exit code -9
+[2026-04-02T10:42:20.031+0000] {standard_task_runner.py:178} ERROR - Job 7 was killed before it finished (likely due to running out of memory)
+[2026-04-02T14:54:21.439+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T14:54:21.472+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T14:54:21.480+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T14:54:21.481+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-02T14:54:21.494+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-01 00:00:00+00:00
+[2026-04-02T14:54:21.505+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp6g6acoxf']
+[2026-04-02T14:54:21.507+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=194) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T14:54:21.508+0000] {standard_task_runner.py:91} INFO - Job 8: Subtask retrain_model
+[2026-04-02T14:54:21.508+0000] {standard_task_runner.py:63} INFO - Started process 202 to run task
+[2026-04-02T14:54:21.578+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [running]> on host e6b711648cf6
+[2026-04-02T14:54:21.677+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T14:54:21.678+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T14:54:26.977+0000] {logging_mixin.py:188} INFO - Training device : cpu
+[2026-04-02T14:54:26.978+0000] {logging_mixin.py:188} INFO - GPU             : cpu
+[2026-04-02T14:54:27.216+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T14:54:27.617+0000] {logging_mixin.py:188} INFO - Train batches: 5582 | Val batches: 621
+[2026-04-02T14:54:27.721+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (No Production version yet)
+[2026-04-02T14:55:53.465+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-02T14:55:53.478+0000] {process_utils.py:132} INFO - Sending 15 to group 202. PIDs of all processes in the group: [202]
+[2026-04-02T14:55:53.479+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 202
+[2026-04-02T16:10:28.642+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T16:10:28.676+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T16:10:28.686+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T16:10:28.686+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-02T16:10:28.699+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-01 00:00:00+00:00
+[2026-04-02T16:10:28.711+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=172) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T16:10:28.710+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp4ojvzgbl']
+[2026-04-02T16:10:28.712+0000] {standard_task_runner.py:63} INFO - Started process 178 to run task
+[2026-04-02T16:10:28.713+0000] {standard_task_runner.py:91} INFO - Job 6: Subtask retrain_model
+[2026-04-02T16:10:28.785+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [running]> on host 8aa79a161adf
+[2026-04-02T16:10:28.882+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T16:10:28.883+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T16:10:33.739+0000] {logging_mixin.py:188} INFO - Training device : cpu
+[2026-04-02T16:10:33.741+0000] {logging_mixin.py:188} INFO - GPU             : cpu
+[2026-04-02T16:10:34.035+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T16:10:34.413+0000] {logging_mixin.py:188} INFO - Train batches: 5582 | Val batches: 621
+[2026-04-02T16:10:34.500+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (No Production version yet)
+[2026-04-02T16:11:17.144+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-02T16:11:17.151+0000] {process_utils.py:132} INFO - Sending 15 to group 178. PIDs of all processes in the group: [178]
+[2026-04-02T16:11:17.156+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 178
+[2026-04-02T16:43:07.249+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T16:43:07.291+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T16:43:07.301+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T16:43:07.302+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 2
+[2026-04-02T16:43:07.316+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-01 00:00:00+00:00
+[2026-04-02T16:43:07.326+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'retrain_model', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpz98hrx5k']
+[2026-04-02T16:43:07.328+0000] {standard_task_runner.py:91} INFO - Job 6: Subtask retrain_model
+[2026-04-02T16:43:07.329+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=192) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T16:43:07.329+0000] {standard_task_runner.py:63} INFO - Started process 198 to run task
+[2026-04-02T16:43:07.404+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.retrain_model scheduled__2026-01-01T00:00:00+00:00 [running]> on host fe26868f97bb
+[2026-04-02T16:43:07.526+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T16:43:07.527+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T16:43:16.831+0000] {logging_mixin.py:188} INFO - Training device : cuda
+[2026-04-02T16:43:16.833+0000] {logging_mixin.py:188} INFO - GPU             : NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-04-02T16:43:16.833+0000] {logging_mixin.py:188} INFO - VRAM            : 6.4 GB
+[2026-04-02T16:43:17.183+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/huggingface_hub/file_download.py:949 FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+[2026-04-02T16:43:21.195+0000] {logging_mixin.py:188} INFO - Train batches: 5582 | Val batches: 621
+[2026-04-02T16:43:21.297+0000] {logging_mixin.py:188} INFO - Cold start: loading bert-base-uncased (No Production version yet)
+[2026-04-02T16:43:54.220+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-04-02T16:43:54.224+0000] {process_utils.py:132} INFO - Sending 15 to group 198. PIDs of all processes in the group: [198]
+[2026-04-02T16:43:54.227+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 198

@@ -1,0 +1,608 @@
+[2026-04-01T14:17:54.676+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T14:17:54.728+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T14:17:54.743+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T14:17:54.744+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T14:17:54.763+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T14:17:54.776+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpi9x92y4a']
+[2026-04-01T14:17:54.780+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T14:17:54.785+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T14:17:54.786+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T14:17:54.873+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host b5734c18a8b4
+[2026-04-01T14:17:55.016+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T14:17:55.017+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T14:17:59.643+0000] {logging_mixin.py:188} INFO - No reference data found — skipping drift check, will retrain.
+[2026-04-01T14:17:59.666+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T14:17:59.667+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T14:17:59.682+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T141754, end_date=20260401T141759
+[2026-04-01T14:17:59.792+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T14:17:59.831+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T14:17:59.834+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T14:31:04.192+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T14:31:04.249+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T14:31:04.262+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T14:31:04.263+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T14:31:04.280+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T14:31:04.291+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmplr9_k2lo']
+[2026-04-01T14:31:04.294+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T14:31:04.298+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T14:31:04.299+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T14:31:04.384+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 5a8f41c00de2
+[2026-04-01T14:31:04.496+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T14:31:04.497+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T14:31:08.766+0000] {logging_mixin.py:188} INFO - No reference data found — skipping drift check, will retrain.
+[2026-04-01T14:31:08.785+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T14:31:08.786+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T14:31:08.801+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T143104, end_date=20260401T143108
+[2026-04-01T14:31:08.928+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T14:31:08.970+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T14:31:08.974+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T14:36:14.546+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T14:36:14.586+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T14:36:14.597+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T14:36:14.598+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T14:36:14.614+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T14:36:14.624+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpqa3844j4']
+[2026-04-01T14:36:14.627+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T14:36:14.627+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T14:36:14.628+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T14:36:14.711+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 711e78878ae5
+[2026-04-01T14:36:14.823+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T14:36:14.827+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T14:36:19.409+0000] {logging_mixin.py:188} INFO - No reference data found — skipping drift check, will retrain.
+[2026-04-01T14:36:19.435+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T14:36:19.435+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T14:36:19.449+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T143614, end_date=20260401T143619
+[2026-04-01T14:36:19.551+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T14:36:19.588+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T14:36:19.591+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T16:07:02.662+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T16:07:02.710+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:07:02.724+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:07:02.725+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T16:07:02.758+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T16:07:02.773+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpijh3l_jg']
+[2026-04-01T16:07:02.778+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T16:07:02.784+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T16:07:02.785+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T16:07:02.882+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host b79aedfc1ecb
+[2026-04-01T16:07:02.333+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T16:07:02.335+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T16:07:05.590+0000] {logging_mixin.py:188} INFO - No reference data found — skipping drift check, will retrain.
+[2026-04-01T16:07:05.624+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T16:07:05.625+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T16:07:05.637+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T160702, end_date=20260401T160705
+[2026-04-01T16:07:05.732+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T16:07:05.765+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T16:07:05.783+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T16:09:55.171+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T16:09:55.206+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:09:55.214+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:09:55.214+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T16:09:55.228+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T16:09:55.238+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmppecsn_eu']
+[2026-04-01T16:09:55.241+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T16:09:55.244+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=216) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T16:09:55.245+0000] {standard_task_runner.py:63} INFO - Started process 217 to run task
+[2026-04-01T16:09:55.314+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host b5b41d3327c2
+[2026-04-01T16:09:55.423+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T16:09:55.424+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T16:09:58.919+0000] {logging_mixin.py:188} INFO - No reference data found — skipping drift check, will retrain.
+[2026-04-01T16:09:58.936+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T16:09:58.936+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T16:09:58.948+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T160955, end_date=20260401T160958
+[2026-04-01T16:09:59.039+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T16:09:59.066+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T16:09:59.082+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T16:14:28.133+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T16:14:28.172+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:14:28.181+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:14:28.182+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T16:14:28.211+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T16:14:28.222+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp6nlg5h5r']
+[2026-04-01T16:14:28.225+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T16:14:28.228+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T16:14:28.229+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T16:14:28.302+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 5adfae6102f4
+[2026-04-01T16:14:28.420+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T16:14:28.421+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T16:14:31.894+0000] {logging_mixin.py:188} INFO - No reference data found — first run, skipping drift check.
+[2026-04-01T16:14:31.931+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T16:14:31.931+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T16:14:31.943+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T161428, end_date=20260401T161431
+[2026-04-01T16:14:32.045+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T16:14:32.075+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T16:14:32.090+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T16:16:00.844+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T16:16:00.882+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:16:00.892+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:16:00.893+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T16:16:00.907+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T16:16:00.917+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpjoi44hr6']
+[2026-04-01T16:16:00.921+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T16:16:00.929+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T16:16:00.930+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T16:16:00.999+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 6d65b24d8f4f
+[2026-04-01T16:16:01.098+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T16:16:01.099+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T16:16:02.824+0000] {logging_mixin.py:188} INFO - No reference data found — first run, skipping drift check.
+[2026-04-01T16:16:02.852+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T16:16:02.855+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T16:16:02.867+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T161600, end_date=20260401T161602
+[2026-04-01T16:16:02.952+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T16:16:02.976+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T16:16:02.978+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T16:18:06.969+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T16:18:07.003+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:18:07.011+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:18:07.011+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T16:18:07.036+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T16:18:07.045+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpxqzqemke']
+[2026-04-01T16:18:07.048+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T16:18:07.051+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T16:18:07.052+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T16:18:07.116+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 7cb8e6eb9be3
+[2026-04-01T16:18:07.227+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T16:18:07.228+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T16:18:10.751+0000] {logging_mixin.py:188} INFO - No reference data found — first run, skipping drift check.
+[2026-04-01T16:18:10.780+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T16:18:10.783+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T16:18:10.794+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T161807, end_date=20260401T161810
+[2026-04-01T16:18:10.890+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T16:18:10.918+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T16:18:10.921+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T16:20:26.968+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T16:20:27.006+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:20:27.014+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T16:20:27.014+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T16:20:27.026+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T16:20:27.035+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmppcnocv_e']
+[2026-04-01T16:20:27.038+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T16:20:27.042+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T16:20:27.043+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T16:20:27.103+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host e5b6412e7951
+[2026-04-01T16:20:27.197+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T16:20:27.198+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T16:20:30.442+0000] {logging_mixin.py:188} INFO - No reference data found — skipping drift check, will retrain.
+[2026-04-01T16:20:30.460+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T16:20:30.461+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T16:20:30.476+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T162027, end_date=20260401T162030
+[2026-04-01T16:20:30.588+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T16:20:30.636+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T16:20:30.640+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T17:20:26.015+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T17:20:26.052+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T17:20:26.062+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T17:20:26.063+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T17:20:26.088+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T17:20:26.101+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpk4v0ftso']
+[2026-04-01T17:20:26.104+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T17:20:26.104+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T17:20:26.104+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T17:20:26.184+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 011936bb5811
+[2026-04-01T17:20:26.304+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T17:20:26.305+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T17:20:30.189+0000] {logging_mixin.py:188} INFO - No reference data found — first run, skipping drift check.
+[2026-04-01T17:20:30.220+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T17:20:30.221+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T17:20:30.232+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T172026, end_date=20260401T172030
+[2026-04-01T17:20:30.359+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T17:20:30.395+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T17:20:30.407+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T17:24:37.761+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T17:24:37.801+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T17:24:37.811+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T17:24:37.812+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T17:24:37.826+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T17:24:37.835+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpjxk39ayy']
+[2026-04-01T17:24:37.837+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T17:24:37.838+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T17:24:37.838+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T17:24:37.914+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 2e8983bc8d6a
+[2026-04-01T17:24:38.023+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T17:24:38.026+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T17:24:41.587+0000] {logging_mixin.py:188} INFO - No reference data found — skipping drift check, will retrain.
+[2026-04-01T17:24:41.618+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T17:24:41.619+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T17:24:41.631+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T172437, end_date=20260401T172441
+[2026-04-01T17:24:41.740+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T17:24:41.774+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T17:24:41.777+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T17:30:36.427+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T17:30:36.464+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T17:30:36.475+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T17:30:36.476+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T17:30:36.491+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T17:30:36.501+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpgd4u9a7b']
+[2026-04-01T17:30:36.503+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T17:30:36.504+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T17:30:36.504+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T17:30:36.586+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 928234e4d0f3
+[2026-04-01T17:30:36.710+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T17:30:36.711+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T17:30:40.744+0000] {logging_mixin.py:188} INFO - No reference data found — first run, skipping drift check.
+[2026-04-01T17:30:40.780+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T17:30:40.780+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T17:30:40.792+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T173036, end_date=20260401T173040
+[2026-04-01T17:30:40.897+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T17:30:40.933+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T17:30:40.945+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T17:36:04.527+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T17:36:04.569+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T17:36:04.579+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T17:36:04.580+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T17:36:04.594+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T17:36:04.604+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpfrglovog']
+[2026-04-01T17:36:04.607+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T17:36:04.607+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T17:36:04.608+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T17:36:04.695+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host d083d19bd9bb
+[2026-04-01T17:36:04.796+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T17:36:04.797+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T17:36:08.519+0000] {logging_mixin.py:188} INFO - No reference data found — first run, skipping drift check.
+[2026-04-01T17:36:08.555+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T17:36:08.556+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T17:36:08.568+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T173604, end_date=20260401T173608
+[2026-04-01T17:36:08.653+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T17:36:08.685+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T17:36:08.687+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-01T23:53:43.266+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-01T23:53:43.297+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T23:53:43.304+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-01T23:53:43.305+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-01T23:53:43.316+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-01T23:53:43.329+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-01T23:53:43.327+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpw0lhhot6']
+[2026-04-01T23:53:43.330+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-01T23:53:43.331+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-01T23:53:43.403+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 9787a47fee55
+[2026-04-01T23:53:43.494+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-01T23:53:43.495+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-01T23:53:47.094+0000] {logging_mixin.py:188} INFO - No reference data found — first run, skipping drift check.
+[2026-04-01T23:53:47.125+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-01T23:53:47.126+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-01T23:53:47.138+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260401T235343, end_date=20260401T235347
+[2026-04-01T23:53:47.245+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-01T23:53:47.277+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-01T23:53:47.279+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T00:53:16.655+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T00:53:16.702+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T00:53:16.713+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T00:53:16.714+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T00:53:16.730+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T00:53:16.741+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmprl89o7iq']
+[2026-04-02T00:53:16.744+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T00:53:16.744+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T00:53:16.745+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-02T00:53:16.836+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host a685d7d4f75a
+[2026-04-02T00:53:16.945+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T00:53:16.946+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T00:53:21.475+0000] {logging_mixin.py:188} INFO - No reference data found — first run, skipping drift check.
+[2026-04-02T00:53:21.514+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T00:53:21.520+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T00:53:21.533+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T005316, end_date=20260402T005321
+[2026-04-02T00:53:21.630+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T00:53:21.663+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T00:53:21.666+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T08:25:05.666+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T08:25:05.700+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T08:25:05.711+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T08:25:05.712+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T08:25:05.731+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T08:25:05.741+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpn9k94egf']
+[2026-04-02T08:25:05.744+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T08:25:05.744+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T08:25:05.745+0000] {standard_task_runner.py:63} INFO - Started process 236 to run task
+[2026-04-02T08:25:05.818+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host ebdb5480f4c1
+[2026-04-02T08:25:05.913+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T08:25:05.914+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T08:25:09.103+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T08:25:09.131+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T08:25:09.132+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T08:25:09.143+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T082505, end_date=20260402T082509
+[2026-04-02T08:25:09.254+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T08:25:09.295+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T08:25:09.310+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T10:20:47.976+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T10:20:48.006+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:20:48.013+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:20:48.014+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T10:20:48.025+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T10:20:48.036+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpwlgaz6_5']
+[2026-04-02T10:20:48.040+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T10:20:48.040+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T10:20:48.042+0000] {standard_task_runner.py:63} INFO - Started process 236 to run task
+[2026-04-02T10:20:48.121+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 1db59ccd1e56
+[2026-04-02T10:20:48.203+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T10:20:48.204+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T10:20:51.371+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T10:20:51.402+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T10:20:51.403+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T10:20:51.413+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T102048, end_date=20260402T102051
+[2026-04-02T10:20:51.507+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T10:20:51.541+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T10:20:51.549+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T10:50:52.492+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T10:50:52.521+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:50:52.528+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:50:52.528+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T10:50:52.539+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T10:50:52.547+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpkv0rkzh_']
+[2026-04-02T10:50:52.549+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T10:50:52.549+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T10:50:52.550+0000] {standard_task_runner.py:63} INFO - Started process 236 to run task
+[2026-04-02T10:50:52.610+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host b5fbc195d9bc
+[2026-04-02T10:50:52.688+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T10:50:52.689+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T10:50:55.705+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T10:50:55.739+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T10:50:55.740+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T10:50:55.751+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T105052, end_date=20260402T105055
+[2026-04-02T10:50:55.856+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T10:50:55.882+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T10:50:55.891+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T10:53:23.654+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T10:53:23.686+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:53:23.693+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:53:23.694+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T10:53:23.705+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T10:53:23.713+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp8wduvd_e']
+[2026-04-02T10:53:23.715+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T10:53:23.715+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T10:53:23.715+0000] {standard_task_runner.py:63} INFO - Started process 236 to run task
+[2026-04-02T10:53:23.779+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host cbd04adcf198
+[2026-04-02T10:53:23.858+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T10:53:23.859+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T10:53:26.759+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T10:53:26.795+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T10:53:26.798+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T10:53:26.812+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T105323, end_date=20260402T105326
+[2026-04-02T10:53:26.901+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T10:53:26.928+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T10:53:26.931+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T10:55:40.525+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T10:55:40.557+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:55:40.566+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T10:55:40.567+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T10:55:40.580+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T10:55:40.589+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpw2lp4wpk']
+[2026-04-02T10:55:40.591+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T10:55:40.595+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T10:55:40.595+0000] {standard_task_runner.py:63} INFO - Started process 236 to run task
+[2026-04-02T10:55:40.666+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 373ec1c1f151
+[2026-04-02T10:55:40.747+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T10:55:40.748+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T10:55:43.791+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T10:55:43.817+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T10:55:43.818+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T10:55:43.827+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T105540, end_date=20260402T105543
+[2026-04-02T10:55:43.900+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T10:55:43.931+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T10:55:43.934+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T11:06:03.692+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T11:06:03.726+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T11:06:03.735+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T11:06:03.736+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T11:06:03.750+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T11:06:03.759+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpz1i4i5wh']
+[2026-04-02T11:06:03.761+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T11:06:03.761+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T11:06:03.762+0000] {standard_task_runner.py:63} INFO - Started process 236 to run task
+[2026-04-02T11:06:03.837+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host f870ff65dae3
+[2026-04-02T11:06:03.926+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T11:06:03.927+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T11:06:06.585+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T11:06:06.612+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T11:06:06.613+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T11:06:06.623+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T110603, end_date=20260402T110606
+[2026-04-02T11:06:06.706+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T11:06:06.730+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T11:06:06.732+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T11:13:33.695+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T11:13:33.722+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T11:13:33.730+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T11:13:33.730+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T11:13:33.742+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T11:13:33.750+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp5l7g3_ym']
+[2026-04-02T11:13:33.752+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=236) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T11:13:33.752+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T11:13:33.753+0000] {standard_task_runner.py:63} INFO - Started process 237 to run task
+[2026-04-02T11:13:33.814+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 50c6265938ea
+[2026-04-02T11:13:33.887+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T11:13:33.888+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T11:13:36.530+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T11:13:36.554+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T11:13:36.555+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T11:13:36.564+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T111333, end_date=20260402T111336
+[2026-04-02T11:13:36.657+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T11:13:36.681+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T11:13:36.683+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T11:15:33.826+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T11:15:33.855+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T11:15:33.862+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T11:15:33.863+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T11:15:33.875+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T11:15:33.883+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp8omcuozu']
+[2026-04-02T11:15:33.885+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T11:15:33.885+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T11:15:33.885+0000] {standard_task_runner.py:63} INFO - Started process 236 to run task
+[2026-04-02T11:15:33.951+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 8cf620bd6d80
+[2026-04-02T11:15:34.027+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T11:15:34.028+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T11:15:36.739+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T11:15:36.767+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T11:15:36.767+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T11:15:36.777+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T111533, end_date=20260402T111536
+[2026-04-02T11:15:36.867+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T11:15:36.893+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T11:15:36.895+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T14:49:39.188+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T14:49:39.230+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T14:49:39.242+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T14:49:39.243+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T14:49:39.261+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T14:49:39.275+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmplr_hmn1p']
+[2026-04-02T14:49:39.278+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T14:49:39.278+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T14:49:39.279+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-02T14:49:39.366+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host e6b711648cf6
+[2026-04-02T14:49:39.480+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T14:49:39.481+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T14:49:43.118+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T14:49:43.146+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T14:49:43.147+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T14:49:43.157+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T144939, end_date=20260402T144943
+[2026-04-02T14:49:43.247+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T14:49:43.277+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T14:49:43.280+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T14:56:59.473+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T14:56:59.509+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T14:56:59.518+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T14:56:59.519+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T14:56:59.532+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T14:56:59.542+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpyxpd6zwf']
+[2026-04-02T14:56:59.545+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T14:56:59.545+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T14:56:59.545+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-02T14:56:59.620+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host fd052f93373d
+[2026-04-02T14:56:59.722+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T14:56:59.725+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T14:57:03.024+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T14:57:03.058+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T14:57:03.059+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T14:57:03.073+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T145659, end_date=20260402T145703
+[2026-04-02T14:57:03.182+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T14:57:03.215+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T14:57:03.217+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T15:15:02.701+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T15:15:02.740+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T15:15:02.750+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T15:15:02.751+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T15:15:02.766+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T15:15:02.776+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpwvo7jvp_']
+[2026-04-02T15:15:02.779+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T15:15:02.779+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T15:15:02.780+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-02T15:15:02.872+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 87249cce9997
+[2026-04-02T15:15:02.986+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T15:15:02.987+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T15:15:06.377+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T15:15:06.411+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T15:15:06.412+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T15:15:06.423+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T151502, end_date=20260402T151506
+[2026-04-02T15:15:06.515+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T15:15:06.541+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T15:15:06.543+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T15:19:14.869+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T15:19:14.901+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T15:19:14.908+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T15:19:14.909+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T15:19:14.920+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T15:19:14.929+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpbypwe6mt']
+[2026-04-02T15:19:14.931+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T15:19:14.931+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T15:19:14.932+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-02T15:19:15.006+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 2ff60c4591e3
+[2026-04-02T15:19:15.090+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T15:19:15.091+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T15:19:18.375+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T15:19:18.414+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T15:19:18.415+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T15:19:18.428+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T151914, end_date=20260402T151918
+[2026-04-02T15:19:18.521+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T15:19:18.549+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T15:19:18.553+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T16:08:50.204+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T16:08:50.245+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T16:08:50.260+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T16:08:50.261+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T16:08:50.287+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T16:08:50.299+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp1rkwhvqn']
+[2026-04-02T16:08:50.303+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T16:08:50.303+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=215) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T16:08:50.304+0000] {standard_task_runner.py:63} INFO - Started process 216 to run task
+[2026-04-02T16:08:50.410+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 8aa79a161adf
+[2026-04-02T16:08:50.514+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T16:08:50.518+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T16:08:54.118+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T16:08:54.148+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T16:08:54.149+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T16:08:54.159+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T160850, end_date=20260402T160854
+[2026-04-02T16:08:54.235+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T16:08:54.274+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T16:08:54.276+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T16:42:07.832+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T16:42:07.865+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T16:42:07.875+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T16:42:07.876+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T16:42:07.888+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T16:42:07.897+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmps9r2cg1g']
+[2026-04-02T16:42:07.899+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T16:42:07.900+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T16:42:07.900+0000] {standard_task_runner.py:63} INFO - Started process 236 to run task
+[2026-04-02T16:42:07.969+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host fe26868f97bb
+[2026-04-02T16:42:08.047+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T16:42:08.048+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T16:42:11.854+0000] {logging_mixin.py:188} INFO - No reference data — first run, skipping drift check.
+[2026-04-02T16:42:11.890+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T16:42:11.891+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T16:42:11.903+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T164207, end_date=20260402T164211
+[2026-04-02T16:42:12.019+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T16:42:12.045+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T16:42:12.048+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-02T19:33:33.076+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T19:33:33.108+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T19:33:33.115+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-02T19:33:33.116+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-02T19:33:33.127+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-02T19:33:33.137+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmp_2_g582n']
+[2026-04-02T19:33:33.140+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T19:33:33.140+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask detect_data_drift
+[2026-04-02T19:33:33.140+0000] {standard_task_runner.py:63} INFO - Started process 236 to run task
+[2026-04-02T19:33:33.212+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 28facf54ec38
+[2026-04-02T19:33:33.299+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-02T19:33:33.300+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T19:33:41.542+0000] {logging_mixin.py:188} INFO - Data drift detected: False  (share=0.00%)
+[2026-04-02T19:33:41.586+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T19:33:41.587+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T19:33:41.598+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260402T193333, end_date=20260402T193341
+[2026-04-02T19:33:41.678+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T19:33:41.701+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T19:33:41.703+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-03T05:33:52.210+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-03T05:33:52.248+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-03T05:33:52.258+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-03T05:33:52.259+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-03T05:33:52.271+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-03T05:33:52.281+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmpq67vky7n']
+[2026-04-03T05:33:52.283+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=259) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-03T05:33:52.283+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask detect_data_drift
+[2026-04-03T05:33:52.284+0000] {standard_task_runner.py:63} INFO - Started process 260 to run task
+[2026-04-03T05:33:52.358+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 829479e3758b
+[2026-04-03T05:33:52.450+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-03T05:33:52.451+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-03T05:34:01.137+0000] {logging_mixin.py:188} INFO - Data drift detected: False  (share=0.00%)
+[2026-04-03T05:34:01.189+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-03T05:34:01.191+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-03T05:34:01.204+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260403T053352, end_date=20260403T053401
+[2026-04-03T05:34:01.304+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-03T05:34:01.335+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-03T05:34:01.338+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-04-03T05:38:32.293+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-03T05:38:32.331+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-03T05:38:32.340+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [queued]>
+[2026-04-03T05:38:32.341+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 2
+[2026-04-03T05:38:32.358+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): detect_data_drift> on 2026-01-01 00:00:00+00:00
+[2026-04-03T05:38:32.368+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'bert_mental_health_quarterly_retrain', 'detect_data_drift', 'scheduled__2026-01-01T00:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/bert_retrain_dag.py', '--cfg-path', '/tmp/tmptlo19mcu']
+[2026-04-03T05:38:32.371+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=260) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-03T05:38:32.372+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask detect_data_drift
+[2026-04-03T05:38:32.372+0000] {standard_task_runner.py:63} INFO - Started process 280 to run task
+[2026-04-03T05:38:32.458+0000] {task_command.py:426} INFO - Running <TaskInstance: bert_mental_health_quarterly_retrain.detect_data_drift scheduled__2026-01-01T00:00:00+00:00 [running]> on host 06d8dab38707
+[2026-04-03T05:38:32.566+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='bert_mental_health_quarterly_retrain' AIRFLOW_CTX_TASK_ID='detect_data_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-01T00:00:00+00:00'
+[2026-04-03T05:38:32.567+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-03T05:38:41.417+0000] {logging_mixin.py:188} INFO - Data drift detected: False  (share=0.00%)
+[2026-04-03T05:38:41.463+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-03T05:38:41.464+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-03T05:38:41.475+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=bert_mental_health_quarterly_retrain, task_id=detect_data_drift, execution_date=20260101T000000, start_date=20260403T053832, end_date=20260403T053841
+[2026-04-03T05:38:41.560+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-03T05:38:41.591+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-03T05:38:41.594+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
